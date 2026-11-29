@@ -1,0 +1,25 @@
+# Hemmelige oplysninger
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tilbudsaviser og lokale data
+aviser/
+data/
+
+# Sikkerhedskopier
+*_backup.py
+*.bak
+
+# Lokale Mac-filer
+.DS_Store
+start_tilbudsagent.sh
