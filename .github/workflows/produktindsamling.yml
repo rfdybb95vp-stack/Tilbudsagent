@@ -1,0 +1,55 @@
+name: Prej Produktindsamling Cloud
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prej-produktindsamling
+  cancel-in-progress: false
+
+jobs:
+  indsamling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      TZ: Europe/Copenhagen
+      PREJ_API_KEY: ${{ secrets.PREJ_API_KEY }}
+
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Kontroller API-noegle
+        run: test -n "$PREJ_API_KEY"
+
+      - name: Kontroller kode
+        run: |
+          python -m py_compile madplan/prej_api.py
+          python -m py_compile madplan/produktindsamling.py
+
+      - name: Indsaml produkter
+        run: python -m madplan.produktindsamling
+
+      - name: Gem fremskridt permanent
+        if: always()
+        run: |
+          git config user.name "Tilbudsagent Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add madplan/produktregister.json data/prej/produktkandidater.json
+          if git diff --cached --quiet; then
+            echo "Ingen nye data"
+          else
+            git commit -m "Automatisk opdatering af produktregister"
+            git push
+          fi
