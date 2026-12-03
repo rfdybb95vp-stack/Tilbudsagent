@@ -6363,5 +6363,6186 @@
     "id": 100,
     "portioner": 4,
     "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingelasagne",
+    "opskriftsfamilie": "kyllingelasagne",
+    "hovedkategori": "kylling",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "lasagneplader",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spinat",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg kylling i tern og spinat.",
+      "Lav opbagt sauce af smoer, mel og maelk.",
+      "Laeg sauce, kylling og plader lagvis.",
+      "Top med ost og bag ved 190 grader til pladerne er moere.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 101,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingesatay med ris",
+    "opskriftsfamilie": "satay",
+    "hovedkategori": "kylling",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peanutbutter",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kokosmaelk",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "agurk",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg kylling paa spyd til gennemstegt.",
+      "Varm peanutbutter, kokosmaelk og soja til sauce.",
+      "Kog ris og server med agurk.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 102,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingerisotto med asparges",
+    "opskriftsfamilie": "kyllingerisotto",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "risottoris",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg kyllingen gennemstegt.",
+      "Sauter loeg og risottoris i smoer.",
+      "Tilsaet varmt vand lidt ad gangen under omroering.",
+      "Vend asparges, kylling og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 103,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingepizza med mozzarella",
+    "opskriftsfamilie": "kyllingepizza",
+    "hovedkategori": "kylling",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt mel, gaer, 250 ml vand og olie.",
+      "Lad haeve 35 minutter.",
+      "Steg kyllingen gennemstegt.",
+      "Rul dejen ud og fordel tomatpure, kylling, peberfrugt og ost.",
+      "Bag ved 230 grader i 12-15 minutter.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 104,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling cordon bleu",
+    "opskriftsfamilie": "cordon_bleu",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "skinke",
+        "maengde": 120,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Skaer en lomme i hvert bryst og fyld med skinke og ost.",
+      "Luk og paner i aeg og rasp.",
+      "Steg og faerdigbag til gennemstegt.",
+      "Server med kogte kartofler og broccoli.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 105,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingefrikasse med asparges",
+    "opskriftsfamilie": "kyllingefrikasse",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og groentsager.",
+      "Kog kylling i mindre stykker til gennemstegt.",
+      "Lav opbagt sauce med maelk og kogevand.",
+      "Vend kylling og groentsager i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 106,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling i fad med ananas",
+    "opskriftsfamilie": "kylling_ananasfad",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ananas",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "karry",
+        "maengde": 8,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun kyllingen.",
+      "Fordel i fad med ananas, peberfrugt, karry og floede.",
+      "Bag ved 190 grader til gennemstegt.",
+      "Server med ris.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 107,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med cremet sennepssauce",
+    "opskriftsfamilie": "kylling_sennep",
+    "hovedkategori": "kylling",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenkaal",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler.",
+      "Steg kyllingen gennemstegt.",
+      "Lav sauce af floede og sennep paa panden.",
+      "Sauter groenkaal og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 108,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingeschnitzel",
+    "opskriftsfamilie": "kyllingeschnitzel",
+    "hovedkategori": "kylling",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aerter",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bank kyllingebryster flade.",
+      "Paner i aeg og rasp.",
+      "Steg gennemstegte og gyldne.",
+      "Server med kartofler, aerter og citron.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 109,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med honning og sesam",
+    "opskriftsfamilie": "kylling_honning_sesam",
+    "hovedkategori": "kylling",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "honning",
+        "maengde": 35,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sesamfroe",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "nudler",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog nudler.",
+      "Steg kylling og broccoli.",
+      "Tilsaet honning og soja og kog ind.",
+      "Drys sesam over og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 110,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingetarteletter med hjemmebagt skal",
+    "opskriftsfamilie": "kyllingetarteletter",
+    "hovedkategori": "kylling",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 125,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Lav dej af 220 g mel, 100 g smoer og lidt vand.",
+      "Bag i smaa forme ved 190 grader.",
+      "Kog kyllingen gennemstegt.",
+      "Lav sauce af resterende mel, smoer og maelk.",
+      "Vend kylling og asparges i og fyld skallerne.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 111,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med sellerimos",
+    "opskriftsfamilie": "kylling_sellerimos",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "selleri",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog selleri og kartofler moere.",
+      "Mos med maelk og smoer.",
+      "Steg kylling gennemstegt.",
+      "Server med kogte gulerodder.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 112,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingequesadillas",
+    "opskriftsfamilie": "kyllingequesadillas",
+    "hovedkategori": "kylling",
+    "tid_min": 25,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tortilla",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 180,
+        "enhed": "g"
+      },
+      {
+        "produkt": "majs",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg kyllingestrimler gennemstegte.",
+      "Fordel kylling, ost, majs og peberfrugt paa tortillaer.",
+      "Fold og steg paa begge sider.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 113,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med cashewnoedder",
+    "opskriftsfamilie": "kylling_cashew",
+    "hovedkategori": "kylling",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "cashewnoedder",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog ris.",
+      "Steg kylling, loeg og peberfrugt.",
+      "Tilsaet soja og cashewnoedder.",
+      "Varm igennem og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 114,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingebroed med hvidloeg",
+    "opskriftsfamilie": "kyllingebroed",
+    "hovedkategori": "kylling",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvidloeg",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 125,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt mel, gaer og 250 ml vand.",
+      "Lad haeve 35 minutter.",
+      "Steg kyllingen gennemstegt.",
+      "Rul dej ud og fyld med kylling, ost og hvidloegssmoer.",
+      "Luk og bag ved 200 grader i 25 minutter.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 115,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med roedbedesalat",
+    "opskriftsfamilie": "kylling_roedbede",
+    "hovedkategori": "kylling",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedbede",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag roedbeder og kartofler i tern.",
+      "Steg kylling gennemstegt.",
+      "Vend bagte roedbeder med aeble og citron.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 116,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med aeble og karry",
+    "opskriftsfamilie": "kylling_aeblekarry",
+    "hovedkategori": "kylling",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "karry",
+        "maengde": 8,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bulgur",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog bulgur.",
+      "Steg kylling og loeg med karry.",
+      "Tilsaet aeble og floede.",
+      "Lad simre til kyllingen er gennemstegt.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 117,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingepasta med parmesan",
+    "opskriftsfamilie": "kylling_parmesanpasta",
+    "hovedkategori": "kylling",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pasta",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenkaal",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pasta.",
+      "Steg kylling gennemstegt.",
+      "Tilsaet groenkaal og floede.",
+      "Vend pasta og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 118,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingedeller med pastinakmos",
+    "opskriftsfamilie": "kylling_pastinakmos",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_kylling",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pastinak",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pastinak og kartofler og mos med maelk.",
+      "Bland fars med aeg og rasp.",
+      "Form deller og steg gennemstegte.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 119,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med rosmarin og bagte loeg",
+    "opskriftsfamilie": "kylling_rosmarin",
+    "hovedkategori": "kylling",
+    "tid_min": 50,
+    "ingredienser": [
+      {
+        "produkt": "kyllingelaar",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedloeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rosmarin",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Fordel kylling, kartofler og loeg i fad.",
+      "Krydr med citron og rosmarin.",
+      "Bag ved 200 grader til kyllingen er gennemstegt.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 120,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingechowder med majs",
+    "opskriftsfamilie": "kylling_chowder",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "majs",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "porre",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og porre i vand.",
+      "Tilsaet kylling i tern og kog gennemstegt.",
+      "Tilsaet majs og maelk.",
+      "Jaevn med mel udrort i vand og kog igennem.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 121,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling med sproede bulgurkager",
+    "opskriftsfamilie": "kylling_bulgurkager",
+    "hovedkategori": "kylling",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bulgur",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomat",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog bulgur og afkoel let.",
+      "Bland med aeg og parmesan og steg flade kager.",
+      "Steg kylling gennemstegt.",
+      "Server med tomat.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 122,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling og broccoli gratin",
+    "opskriftsfamilie": "kylling_broccoligratin",
+    "hovedkategori": "kylling",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Forkog kartofler og broccoli.",
+      "Steg kyllingen gennemstegt.",
+      "Fordel i fad og haeld aeg og maelk over.",
+      "Top med ost og bag til aeggemassen er fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 123,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kylling tikka med flodesauce",
+    "opskriftsfamilie": "kylling_tikka",
+    "hovedkategori": "kylling",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ingefaer",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spidskommen",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "paprika",
+        "maengde": 8,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Krydr kyllingen og steg den.",
+      "Tilsaet tomater og ingefaer.",
+      "Lad simre til gennemstegt og vend floede i.",
+      "Server med ris.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 124,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kyllingesalat med aeble og noedder",
+    "opskriftsfamilie": "kylling_aeblesalat",
+    "hovedkategori": "kylling",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salat",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "cashewnoedder",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg kylling gennemstegt og skaer i skiver.",
+      "Vend salat med aeble, noedder og citron.",
+      "Server med kylling og rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 125,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Klassisk lasagne",
+    "opskriftsfamilie": "klassisk_lasagne",
+    "hovedkategori": "oksekoed",
+    "tid_min": 60,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "lasagneplader",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun koed og loeg og tilsaet tomater.",
+      "Lav opbagt maelkesauce.",
+      "Laeg sauce og lasagneplader lagvis.",
+      "Top med ost og bag ved 190 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 126,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Cheeseburgere med ovnfritter",
+    "opskriftsfamilie": "cheeseburger",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "burgerboller",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salat",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomat",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag kartoffelfritter ved 220 grader.",
+      "Form og steg boeffer gennemstegte.",
+      "Smelt ost paa boefferne.",
+      "Saml burgere med salat og tomat.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 127,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedspizza",
+    "opskriftsfamilie": "okse_pizza",
+    "hovedkategori": "oksekoed",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Brun koed og loeg.",
+      "Rul dej ud og fordel tomatpure, koed og ost.",
+      "Bag ved 230 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 128,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Moussaka med oksekoed",
+    "opskriftsfamilie": "okse_moussaka",
+    "hovedkategori": "oksekoed",
+    "tid_min": 60,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aubergine",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Forbag aubergine og kartoffelskiver.",
+      "Brun koed og tilsaet tomater.",
+      "Lav opbagt maelkesauce.",
+      "Laeg lagvis og bag ved 190 grader til moert.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 129,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsenchiladas",
+    "opskriftsfamilie": "okse_enchiladas",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tortilla",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kidneyboenner",
+        "maengde": 240,
+        "enhed": "g"
+      },
+      {
+        "produkt": "paprika",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun koed med paprika og boenner.",
+      "Fyld tortillaer og rul dem sammen i et fad.",
+      "Daek med tomater og ost.",
+      "Bag ved 200 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 130,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med sellerifritter",
+    "opskriftsfamilie": "okse_sellerifritter",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "selleri",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag selleri og kartofler i stave.",
+      "Steg koed i tynde strimler.",
+      "Lav sauce af floede og sennep.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 131,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedskoedbroed",
+    "opskriftsfamilie": "okse_koedbroed",
+    "hovedkategori": "oksekoed",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "havregryn",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bland fars med aeg, loeg og havregryn.",
+      "Form et koedbroed og bag gennemstegt ved 190 grader.",
+      "Bag kartofler og gulerodder ved siden af.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 132,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med floedekartofler",
+    "opskriftsfamilie": "okse_floedekartofler",
+    "hovedkategori": "oksekoed",
+    "tid_min": 60,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvidloeg",
+        "maengde": 10,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Skaer kartofler tyndt og bag med floede og hvidloeg til moere.",
+      "Steg tynde koedstrimler.",
+      "Damp broccoli og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 133,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsgratin med blomkaal",
+    "opskriftsfamilie": "okse_blomkaalsgratin",
+    "hovedkategori": "oksekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "blomkaal",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pasta",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pasta og blomkaal.",
+      "Brun koed.",
+      "Lav jaevnet maelkesauce.",
+      "Fordel i fad, top med ost og bag ved 200 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 134,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedspandekager",
+    "opskriftsfamilie": "okse_pandekager",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Pisk mel, aeg og maelk til dej.",
+      "Steg pandekager.",
+      "Brun koed og loeg med tomatpure.",
+      "Fyld pandekagerne.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 135,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med cremet pebersauce",
+    "opskriftsfamilie": "okse_pebersauce",
+    "hovedkategori": "oksekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler.",
+      "Steg tynde koedstrimler.",
+      "Kog panden af med floede og peber.",
+      "Damp asparges og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 136,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med bagt roedbede",
+    "opskriftsfamilie": "okse_roedbede",
+    "hovedkategori": "oksekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedbede",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedloeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag roedbeder, kartofler og loeg.",
+      "Form boeffer med sennep.",
+      "Steg gennemstegte og server med groentsager.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 137,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsrisotto",
+    "opskriftsfamilie": "okse_risotto",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "risottoris",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun koed og svampe.",
+      "Sauter loeg og risottoris.",
+      "Tilsaet varmt vand lidt ad gangen.",
+      "Vend koed, svampe og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 138,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed i peanutgryde",
+    "opskriftsfamilie": "okse_peanutgryde",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peanutbutter",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "soed_kartoffel",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun koedet.",
+      "Tilsaet tomater, peanutbutter og kartoffeltern.",
+      "Lad simre til kartoflerne er moere.",
+      "Server med ris.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 139,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsfyldte bagekartofler",
+    "opskriftsfamilie": "okse_bagekartofler",
+    "hovedkategori": "oksekoed",
+    "tid_min": 65,
+    "ingredienser": [
+      {
+        "produkt": "kartofler",
+        "maengde": 1200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 120,
+        "enhed": "g"
+      },
+      {
+        "produkt": "majs",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag store kartofler moere.",
+      "Brun koed med majs og tomatpure.",
+      "Udhul kartoflerne og bland fyldet med koed.",
+      "Top med ost og bag kort.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 140,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med cremet spinat",
+    "opskriftsfamilie": "okse_cremet_spinat",
+    "hovedkategori": "oksekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spinat",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvidloeg",
+        "maengde": 10,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler.",
+      "Steg tynde koedstrimler.",
+      "Sauter spinat og hvidloeg og tilsaet floede.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 141,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsboller med parmesan",
+    "opskriftsfamilie": "okse_parmesanboller",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 70,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pasta",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bland fars, aeg, rasp og parmesan.",
+      "Form og brun boller.",
+      "Lad dem simre gennemstegte i tomater.",
+      "Server med pasta.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 142,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsfranskbroed med ost",
+    "opskriftsfamilie": "okse_fyldt_broed",
+    "hovedkategori": "oksekoed",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Brun koed og loeg med tomatpure.",
+      "Rul dej ud, fyld med koed og ost og luk.",
+      "Bag ved 200 grader til gennembagt.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 143,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med sesam og groenkaal",
+    "opskriftsfamilie": "okse_sesamkaal",
+    "hovedkategori": "oksekoed",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenkaal",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "nudler",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sesamfroe",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ingefaer",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog nudler.",
+      "Steg tynde koedstrimler med ingefaer.",
+      "Tilsaet groenkaal og soja.",
+      "Vend nudler og sesam i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 144,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedssuppe med rodfrugter",
+    "opskriftsfamilie": "okse_rodfrugtsuppe",
+    "hovedkategori": "oksekoed",
+    "tid_min": 90,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "selleri",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pastinak",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog koed i vand til moert.",
+      "Tilsaet groentsager i tern.",
+      "Kog til alt er moert og smag til.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 145,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med sennepsmos",
+    "opskriftsfamilie": "okse_sennepsmos",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "porre",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og mos med maelk, smoer og sennep.",
+      "Form og steg hakkeboeffer.",
+      "Sauter porrer og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 146,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsruller med ost",
+    "opskriftsfamilie": "okse_osteruller",
+    "hovedkategori": "oksekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bland fars med aeg og rasp.",
+      "Form aflange ruller omkring ost.",
+      "Steg gennemstegte.",
+      "Server med ris og stegt peberfrugt.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 147,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoedsnachos med hjemmebagte chips",
+    "opskriftsfamilie": "okse_nachos",
+    "hovedkategori": "oksekoed",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tortilla",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sorte_boenner",
+        "maengde": 240,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomat",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "majs",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Skaer tortillaer i trekanter og bag sproede.",
+      "Brun koed og tilsaet boenner og majs.",
+      "Fordel paa chips med ost og bag kort.",
+      "Top med tomat.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 148,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed og svampe i butterdejsfri pie",
+    "opskriftsfamilie": "okse_svampepie",
+    "hovedkategori": "oksekoed",
+    "tid_min": 60,
+    "ingredienser": [
+      {
+        "produkt": "oksekoed_i_tern",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 120,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Lav dej af 270 g mel, 100 g smoer og vand.",
+      "Steg tynde koedstrimler, svampe og loeg.",
+      "Tilsaet floede og resterende mel og kog ind.",
+      "Daek fyldet med dej og bag ved 200 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 149,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Oksekoed med honningbagte pastinakker",
+    "opskriftsfamilie": "okse_honningpastinak",
+    "hovedkategori": "oksekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pastinak",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "honning",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "timian",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag pastinak og kartofler med honning og timian.",
+      "Form og steg boeffer gennemstegte.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 150,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Hjemmelavet flaeskestegsinspireret moerbrad",
+    "opskriftsfamilie": "moerbrad_roedbede",
+    "hovedkategori": "grisekoed",
+    "tid_min": 50,
+    "ingredienser": [
+      {
+        "produkt": "svinemoerbrad",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedbede",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg moerbrad til sikker kernetemperatur.",
+      "Kog kartofler og bag roedbeder.",
+      "Lav sauce af stegesky og floede.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 151,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Skinkepizza med ananas",
+    "opskriftsfamilie": "hawaiipizza",
+    "hovedkategori": "grisekoed",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "skinke",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ananas",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Rul ud og fordel tomatpure, skinke, ananas og ost.",
+      "Bag ved 230 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 152,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Pasta carbonara",
+    "opskriftsfamilie": "carbonara",
+    "hovedkategori": "grisekoed",
+    "tid_min": 25,
+    "ingredienser": [
+      {
+        "produkt": "pasta",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bacon",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pasta og steg bacon sproedt.",
+      "Pisk aeg med parmesan.",
+      "Vend pasta og bacon sammen.",
+      "Roer aeggeblandingen i ved lav varme til den tykner og er sikkert varmebehandlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 153,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Svinemoerbrad med aebler",
+    "opskriftsfamilie": "moerbrad_aeble",
+    "hovedkategori": "grisekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "svinemoerbrad",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler.",
+      "Steg moerbrad til sikker kernetemperatur.",
+      "Sauter aebler og loeg i smoer.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 154,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Braendende kaerlighed",
+    "opskriftsfamilie": "braendende_kaerlighed",
+    "hovedkategori": "grisekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kartofler",
+        "maengde": 1200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bacon",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og mos med maelk og smoer.",
+      "Steg bacon sproedt og loeg gyldne.",
+      "Fordel over mosen.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 155,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoedslasagne med porre",
+    "opskriftsfamilie": "gris_lasagne",
+    "hovedkategori": "grisekoed",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "hakket_grisekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "porre",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "lasagneplader",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun fars og porrer.",
+      "Lav opbagt maelkesauce.",
+      "Laeg lagvis med lasagneplader.",
+      "Top med ost og bag ved 190 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 156,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Svinemoerbrad med floedekartofler",
+    "opskriftsfamilie": "moerbrad_floedekartofler",
+    "hovedkategori": "grisekoed",
+    "tid_min": 60,
+    "ingredienser": [
+      {
+        "produkt": "svinemoerbrad",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvidloeg",
+        "maengde": 10,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag kartoffelskiver med floede og hvidloeg.",
+      "Steg moerbrad til sikker kernetemperatur.",
+      "Damp broccoli og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 157,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoed i sursoed sauce",
+    "opskriftsfamilie": "gris_sursoed",
+    "hovedkategori": "grisekoed",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ananas",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peberfrugt",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "honning",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog ris.",
+      "Steg koed og peberfrugt.",
+      "Tilsaet ananas, tomatpure, citron og honning.",
+      "Lad simre til koedet er faerdigt.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 158,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoedsschnitzel",
+    "opskriftsfamilie": "gris_schnitzel",
+    "hovedkategori": "grisekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aerter",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bank koedskiver flade.",
+      "Paner i aeg og rasp og steg grundigt.",
+      "Kog kartofler og aerter.",
+      "Server med citron.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 159,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Skinkegratin med blomkaal",
+    "opskriftsfamilie": "skinke_blomkaalsgratin",
+    "hovedkategori": "grisekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "skinke",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "blomkaal",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Forkog blomkaal og kartofler.",
+      "Fordel med skinke i fad.",
+      "Haeld aeg og maelk over og top med ost.",
+      "Bag til aeggemassen er fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 160,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Poelsegryde med hvide boenner",
+    "opskriftsfamilie": "poelse_boennegryde",
+    "hovedkategori": "grisekoed",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "poelser",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvide_boenner",
+        "maengde": 480,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg poelser i skiver.",
+      "Tilsaet gulerod, tomater og draenede boenner.",
+      "Lad simre og server med rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 161,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Baconrisotto med svampe",
+    "opskriftsfamilie": "baconrisotto",
+    "hovedkategori": "grisekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "bacon",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "risottoris",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg bacon og svampe.",
+      "Sauter loeg og risottoris.",
+      "Tilsaet varmt vand gradvist.",
+      "Vend bacon, svampe og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 162,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoedsfrikasse",
+    "opskriftsfamilie": "gris_frikasse",
+    "hovedkategori": "grisekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aerter",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog koed i mindre stykker til moert.",
+      "Kog kartofler og groentsager.",
+      "Jaevn kogesky med maelk og mel.",
+      "Vend det hele sammen.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 163,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Skinke og ost i hjemmebagt calzone",
+    "opskriftsfamilie": "skinkecalzone",
+    "hovedkategori": "grisekoed",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "skinke",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Rul ud i fire cirkler.",
+      "Fyld med skinke, tomatpure og ost.",
+      "Luk og bag ved 220 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 164,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoed med peanutnudler",
+    "opskriftsfamilie": "gris_peanutnudler",
+    "hovedkategori": "grisekoed",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "nudler",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peanutbutter",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spidskaal",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog nudler.",
+      "Steg koed og snittede groentsager.",
+      "Roer peanutbutter og soja med lidt varmt vand.",
+      "Vend sauce og nudler i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 165,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Bacon og aeg paa rugbroed",
+    "opskriftsfamilie": "bacon_aeg_rugbroed",
+    "hovedkategori": "grisekoed",
+    "tid_min": 20,
+    "ingredienser": [
+      {
+        "produkt": "bacon",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomat",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "agurk",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg bacon sproedt.",
+      "Tilbered aeg til de er faste.",
+      "Server paa rugbroed med tomat og agurk.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 166,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Svinemoerbrad med parmesanpanering",
+    "opskriftsfamilie": "moerbrad_parmesan",
+    "hovedkategori": "grisekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "svinemoerbrad",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 70,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rasp",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Skaer moerbrad i medaljoner.",
+      "Paner i aeg, rasp og parmesan.",
+      "Steg grundigt.",
+      "Server med bagte kartofler.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 167,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoed med honning og sennep",
+    "opskriftsfamilie": "gris_honningsennep",
+    "hovedkategori": "grisekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "honning",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag kartofler og gulerodder.",
+      "Steg koedet grundigt.",
+      "Glaser med honning og sennep og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 168,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Skinkefyldte squash med ost",
+    "opskriftsfamilie": "skinke_squash",
+    "hovedkategori": "grisekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "skinke",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "squash",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog ris.",
+      "Halver og udhul squash.",
+      "Bland ris, skinke, squashfyld og tomatpure.",
+      "Fyld squash, top med ost og bag ved 200 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 169,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Poelser med kartoffelmos og loegsauce",
+    "opskriftsfamilie": "poelser_loegsauce",
+    "hovedkategori": "grisekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "poelser",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 1100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og mos med maelk og smoer.",
+      "Steg poelser.",
+      "Steg loeg og lav jaevnet sauce med mel og vand.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 170,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoedsgryde med selleri",
+    "opskriftsfamilie": "gris_sellerigryde",
+    "hovedkategori": "grisekoed",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "selleri",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pastinak",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bulgur",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Brun koedet.",
+      "Tilsaet selleri og pastinak i tern og lidt vand.",
+      "Lad simre til moert og tilsaet floede.",
+      "Server med bulgur.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 171,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Bacon og groenkaalstaerte",
+    "opskriftsfamilie": "bacon_groenkaalstaerte",
+    "hovedkategori": "grisekoed",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "bacon",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenkaal",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Lav taertedej af mel, smoer og vand.",
+      "Forbag bunden.",
+      "Steg bacon og groenkaal.",
+      "Fordel fyld og aeggemasse i bunden og bag fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 172,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoed med kanel og aeble",
+    "opskriftsfamilie": "gris_kanel_aeble",
+    "hovedkategori": "grisekoed",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "couscous",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kanel",
+        "maengde": 2,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg koed og loeg med kanel.",
+      "Tilsaet aeble og gulerod og lidt vand.",
+      "Lad simre til koedet er faerdigt.",
+      "Server med couscous.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 173,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Skinke og osteomelet",
+    "opskriftsfamilie": "skinkeomelet",
+    "hovedkategori": "grisekoed",
+    "tid_min": 25,
+    "ingredienser": [
+      {
+        "produkt": "skinke",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spinat",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg skinke og spinat.",
+      "Haeld sammenpiskede aeg over.",
+      "Drys ost paa og steg under laag til fast.",
+      "Server med rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 174,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Grisekoed med bagt blomkaal og ostesauce",
+    "opskriftsfamilie": "gris_blomkaal_ostesauce",
+    "hovedkategori": "grisekoed",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "blomkaal",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 25,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag blomkaal og kartofler.",
+      "Steg koed grundigt.",
+      "Lav jaevnet maelkesauce og smelt ost i.",
+      "Server samlet.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 175,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk spinatlasagne",
+    "opskriftsfamilie": "spinatlasagne",
+    "hovedkategori": "vegetar",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "spinat",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "lasagneplader",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Sauter spinat.",
+      "Lav opbagt maelkesauce.",
+      "Laeg spinat, sauce og plader lagvis.",
+      "Top med ost og bag ved 190 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 176,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Pizza margherita",
+    "opskriftsfamilie": "margherita",
+    "hovedkategori": "vegetar",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "basilikum",
+        "maengde": 10,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Kog tomater ind til sauce.",
+      "Rul dej ud og fordel sauce og mozzarella.",
+      "Bag ved 230 grader og top med basilikum.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 177,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Svamperisotto",
+    "opskriftsfamilie": "svamperisotto",
+    "hovedkategori": "vegetar",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "risottoris",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon_brune",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg svampe.",
+      "Sauter loeg og risottoris i smoer.",
+      "Tilsaet varmt vand gradvist.",
+      "Vend svampe og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 178,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Macaroni and cheese",
+    "opskriftsfamilie": "mac_and_cheese",
+    "hovedkategori": "vegetar",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "pasta",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pasta og broccoli.",
+      "Lav opbagt maelkesauce og smelt ost i.",
+      "Vend pasta og broccoli i saucen.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 179,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Blomkaalsgratin",
+    "opskriftsfamilie": "blomkaalsgratin",
+    "hovedkategori": "vegetar",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "blomkaal",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Forkog blomkaal og kartofler.",
+      "Lav opbagt sauce.",
+      "Afkoel lidt og vend aeg i.",
+      "Fordel i fad med ost og bag til fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 180,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk porretaerte",
+    "opskriftsfamilie": "porretaerte",
+    "hovedkategori": "vegetar",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "porre",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Lav taertedej og forbag bunden.",
+      "Sauter porrer.",
+      "Fordel i bunden med aeg, maelk og ost.",
+      "Bag til fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 181,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Roedbedeboeffer med kartoffelmos",
+    "opskriftsfamilie": "roedbedeboeffer",
+    "hovedkategori": "vegetar",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "roedbede",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "havregryn",
+        "maengde": 120,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "maelk",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 30,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Riv roedbeder og pres vaesken ud.",
+      "Bland med havregryn og aeg.",
+      "Form boeffer og steg grundigt.",
+      "Server med kartoffelmos.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 182,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetariske enchiladas",
+    "opskriftsfamilie": "vegetar_enchiladas",
+    "hovedkategori": "vegetar",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "tortilla",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sorte_boenner",
+        "maengde": 480,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 180,
+        "enhed": "g"
+      },
+      {
+        "produkt": "majs",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Fyld tortillaer med boenner og majs.",
+      "Laeg i fad med tomater og ost.",
+      "Bag ved 200 grader til gennemvarme.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 183,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kartoffel og porresuppe",
+    "opskriftsfamilie": "porresuppe",
+    "hovedkategori": "vegetar",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "kartofler",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "porre",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og porrer i vand.",
+      "Blend suppen.",
+      "Tilsaet floede og varm igennem.",
+      "Server med rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 184,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk fried rice med cashew",
+    "opskriftsfamilie": "cashewris",
+    "hovedkategori": "vegetar",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "ris",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "cashewnoedder",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aerter",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sojasauce",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog ris.",
+      "Steg groentsager og aeg.",
+      "Vend ris og soja i og steg grundigt.",
+      "Top med cashewnoedder.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 185,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Groentsagslasagne med mozzarella",
+    "opskriftsfamilie": "groentsagslasagne",
+    "hovedkategori": "vegetar",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "lasagneplader",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "squash",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aubergine",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Steg squash og aubergine.",
+      "Laeg groentsager, tomater og lasagneplader lagvis.",
+      "Top med mozzarella.",
+      "Bag ved 190 grader til moert.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 186,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Aspargesrisotto",
+    "opskriftsfamilie": "aspargesrisotto",
+    "hovedkategori": "vegetar",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "risottoris",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "smoer",
+        "maengde": 40,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Sauter loeg og risottoris i smoer.",
+      "Tilsaet varmt vand gradvist.",
+      "Vend asparges i mod slutningen.",
+      "Afslut med parmesan.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 187,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetariske osteburgere",
+    "opskriftsfamilie": "vegetar_osteburger",
+    "hovedkategori": "vegetar",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kikaerter",
+        "maengde": 480,
+        "enhed": "g"
+      },
+      {
+        "produkt": "havregryn",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "burgerboller",
+        "maengde": 320,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salat",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Mos boenner med havregryn og aeg.",
+      "Form og steg boeffer.",
+      "Smelt ost paa boefferne.",
+      "Server i burgerboller med salat.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 188,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Cremet pasta med groenkaal",
+    "opskriftsfamilie": "groenkaalspasta",
+    "hovedkategori": "vegetar",
+    "tid_min": 25,
+    "ingredienser": [
+      {
+        "produkt": "pasta",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenkaal",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvidloeg",
+        "maengde": 10,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pasta.",
+      "Sauter groenkaal og hvidloeg.",
+      "Tilsaet floede.",
+      "Vend pasta og parmesan i.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 189,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk peanutkarry",
+    "opskriftsfamilie": "vegetar_peanutkarry",
+    "hovedkategori": "vegetar",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "tofu",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peanutbutter",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kokosmaelk",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "karry",
+        "maengde": 8,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog ris.",
+      "Steg tofu og broccoli.",
+      "Tilsaet karry, kokosmaelk og peanutbutter.",
+      "Lad simre og server.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 190,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Bagt selleri med linsesalat",
+    "opskriftsfamilie": "bagt_selleri",
+    "hovedkategori": "vegetar",
+    "tid_min": 55,
+    "ingredienser": [
+      {
+        "produkt": "selleri",
+        "maengde": 1000,
+        "enhed": "g"
+      },
+      {
+        "produkt": "groenne_linser",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "citron",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "sennep",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Skaer selleri i tykke skiver og bag moere.",
+      "Kog linser.",
+      "Vend linser med aeble, citron og sennep.",
+      "Server med selleri.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 191,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetariske calzones",
+    "opskriftsfamilie": "vegetar_calzone",
+    "hovedkategori": "vegetar",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "spinat",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Steg spinat og svampe og draen vaesken.",
+      "Fyld dejcirkler med groent og ost.",
+      "Luk og bag ved 220 grader.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 192,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Aeggekage med asparges og parmesan",
+    "opskriftsfamilie": "asparges_frittata",
+    "hovedkategori": "vegetar",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "aeg",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "asparges",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Forkog kartofler i skiver.",
+      "Sauter asparges.",
+      "Fordel paa pande med aeg og parmesan.",
+      "Tilbered under laag til fast.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 193,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Cremet roedbedesuppe",
+    "opskriftsfamilie": "roedbedesuppe",
+    "hovedkategori": "vegetar",
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "roedbede",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog roedbeder, kartofler og loeg moere.",
+      "Blend suppen.",
+      "Tilsaet floede og varm igennem.",
+      "Server med rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 194,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk blomkaalspizza",
+    "opskriftsfamilie": "blomkaalspizza",
+    "hovedkategori": "vegetar",
+    "tid_min": 50,
+    "ingredienser": [
+      {
+        "produkt": "blomkaal",
+        "maengde": 700,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "revet_ost",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomatpure",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "champignon",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Riv blomkaal, varm og pres vaesken ud.",
+      "Bland med aeg og halvdelen af osten.",
+      "Forbag bunden ved 210 grader.",
+      "Top med tomatpure, svampe og resten af osten og bag faerdig.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 195,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Kartoffelgnocchi med tomatsauce",
+    "opskriftsfamilie": "gnocchi",
+    "hovedkategori": "vegetar",
+    "tid_min": 50,
+    "ingredienser": [
+      {
+        "produkt": "kartofler",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 50,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 80,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog kartofler og mos dem.",
+      "Aelt med mel og aeg til dej.",
+      "Form smaa gnocchi og kog til gennemkogte.",
+      "Server med indkogt tomatsauce og parmesan.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 196,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetariske majsfritters",
+    "opskriftsfamilie": "majsfritters",
+    "hovedkategori": "vegetar",
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "majs",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeg",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hvedemel",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "bagepulver",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salat",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "tomat",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bland majs med aeg, mel og bagepulver.",
+      "Steg smaa fritters gennemstegte.",
+      "Server med salat, tomat og rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 197,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Bagte auberginer med mozzarella",
+    "opskriftsfamilie": "aubergine_parmigiana",
+    "hovedkategori": "vegetar",
+    "tid_min": 45,
+    "ingredienser": [
+      {
+        "produkt": "aubergine",
+        "maengde": 900,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "parmesan",
+        "maengde": 60,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pitabroed",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Bag aubergineskiver.",
+      "Laeg dem lagvis med tomater og ost.",
+      "Bag ved 200 grader til gyldent.",
+      "Server med broed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 198,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Pastinak og aeblesuppe",
+    "opskriftsfamilie": "pastinak_aeblesuppe",
+    "hovedkategori": "vegetar",
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "pastinak",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "aeble",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "floede",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rugbroed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Kog pastinak, aeble og kartofler moere.",
+      "Blend med kogevand.",
+      "Tilsaet floede og varm igennem.",
+      "Server med rugbroed.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 199,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
+  },
+  {
+    "navn": "Vegetarisk kartoffelpizza med rosmarin",
+    "opskriftsfamilie": "kartoffelpizza",
+    "hovedkategori": "vegetar",
+    "tid_min": 80,
+    "ingredienser": [
+      {
+        "produkt": "hvedemel",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gaer",
+        "maengde": 20,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 600,
+        "enhed": "g"
+      },
+      {
+        "produkt": "mozzarella",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rosmarin",
+        "maengde": 5,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roedloeg",
+        "maengde": 150,
+        "enhed": "g"
+      },
+      {
+        "produkt": "rapsolie",
+        "maengde": 15,
+        "enhed": "g"
+      },
+      {
+        "produkt": "salt",
+        "maengde": 3,
+        "enhed": "g"
+      },
+      {
+        "produkt": "peber",
+        "maengde": 1,
+        "enhed": "g"
+      }
+    ],
+    "fremgangsmaade": [
+      "Aelt dej med 250 ml vand og lad haeve.",
+      "Rul ud og fordel meget tynde kartoffelskiver, loeg og ost.",
+      "Krydr med rosmarin.",
+      "Bag ved 220 grader til kartoflerne er moere.",
+      "Smag til med salt og peber."
+    ],
+    "opbevaring": "Koel rester hurtigt ned. Opbevar ved hoejst 5 grader i 1-2 dage eller frys rettidigt. Genopvarm grundigt.",
+    "id": 200,
+    "portioner": 4,
+    "datakvalitet": "opskrift_ikke_praktisk_testet"
   }
 ]

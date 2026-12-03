@@ -963,5 +963,467 @@
       "kostfibre_g": 38,
       "datakvalitet": "foreloebigt_estimat"
     }
+  },
+  "maelk": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 47,
+      "protein_g": 3.5,
+      "kulhydrat_g": 4.7,
+      "fedt_g": 1.5,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "floede": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 360,
+      "protein_g": 2,
+      "kulhydrat_g": 3,
+      "fedt_g": 38,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "smoer": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 740,
+      "protein_g": 0.7,
+      "kulhydrat_g": 0.7,
+      "fedt_g": 82,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "revet_ost": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 25,
+      "kulhydrat_g": 1,
+      "fedt_g": 27,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "mozzarella": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 250,
+      "protein_g": 18,
+      "kulhydrat_g": 2,
+      "fedt_g": 19,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "parmesan": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ],
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 400,
+      "protein_g": 32,
+      "kulhydrat_g": 0,
+      "fedt_g": 30,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "lasagneplader": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 12,
+      "kulhydrat_g": 70,
+      "fedt_g": 2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "risottoris": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 7,
+      "kulhydrat_g": 78,
+      "fedt_g": 1,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "gaer": {
+    "kostkategorier": [],
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 105,
+      "protein_g": 8,
+      "kulhydrat_g": 10,
+      "fedt_g": 2,
+      "kostfibre_g": 7,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "bagepulver": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 100,
+      "protein_g": 0,
+      "kulhydrat_g": 25,
+      "fedt_g": 0,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "rugbroed": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 210,
+      "protein_g": 6,
+      "kulhydrat_g": 40,
+      "fedt_g": 2,
+      "kostfibre_g": 8,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "burgerboller": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 280,
+      "protein_g": 9,
+      "kulhydrat_g": 49,
+      "fedt_g": 6,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "selleri": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 42,
+      "protein_g": 1.5,
+      "kulhydrat_g": 7,
+      "fedt_g": 0.3,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "pastinak": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 75,
+      "protein_g": 1.2,
+      "kulhydrat_g": 15,
+      "fedt_g": 0.3,
+      "kostfibre_g": 5,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "roedbede": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 43,
+      "protein_g": 1.6,
+      "kulhydrat_g": 8,
+      "fedt_g": 0.2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "groenkaal": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 49,
+      "protein_g": 4,
+      "kulhydrat_g": 5,
+      "fedt_g": 1,
+      "kostfibre_g": 4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "asparges": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 20,
+      "protein_g": 2.2,
+      "kulhydrat_g": 2,
+      "fedt_g": 0.2,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "champignon_brune": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 22,
+      "protein_g": 3,
+      "kulhydrat_g": 2,
+      "fedt_g": 0.3,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "roedloeg": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 40,
+      "protein_g": 1.1,
+      "kulhydrat_g": 8,
+      "fedt_g": 0.1,
+      "kostfibre_g": 1.7,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "aeble": {
+    "kostkategorier": [],
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 52,
+      "protein_g": 0.3,
+      "kulhydrat_g": 12,
+      "fedt_g": 0.2,
+      "kostfibre_g": 2.4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "ananas": {
+    "kostkategorier": [],
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 60,
+      "protein_g": 0.4,
+      "kulhydrat_g": 14,
+      "fedt_g": 0.1,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "peanutbutter": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 600,
+      "protein_g": 25,
+      "kulhydrat_g": 15,
+      "fedt_g": 50,
+      "kostfibre_g": 7,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "sesamfroe": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 573,
+      "protein_g": 18,
+      "kulhydrat_g": 12,
+      "fedt_g": 50,
+      "kostfibre_g": 12,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "cashewnoedder": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 553,
+      "protein_g": 18,
+      "kulhydrat_g": 27,
+      "fedt_g": 44,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "sennep": {
+    "kostkategorier": [],
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "ernaering_pr_100g": {
+      "kcal": 70,
+      "protein_g": 4,
+      "kulhydrat_g": 5,
+      "fedt_g": 4,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "honning": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 304,
+      "protein_g": 0.3,
+      "kulhydrat_g": 82,
+      "fedt_g": 0,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kanel": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 247,
+      "protein_g": 4,
+      "kulhydrat_g": 28,
+      "fedt_g": 1,
+      "kostfibre_g": 53,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "timian": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 276,
+      "protein_g": 9,
+      "kulhydrat_g": 26,
+      "fedt_g": 7,
+      "kostfibre_g": 37,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "rosmarin": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 331,
+      "protein_g": 5,
+      "kulhydrat_g": 21,
+      "fedt_g": 15,
+      "kostfibre_g": 43,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "muskatnoed": {
+    "kostkategorier": [],
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "ernaering_pr_100g": {
+      "kcal": 525,
+      "protein_g": 6,
+      "kulhydrat_g": 28,
+      "fedt_g": 36,
+      "kostfibre_g": 21,
+      "datakvalitet": "foreloebigt_estimat"
+    }
   }
 }
