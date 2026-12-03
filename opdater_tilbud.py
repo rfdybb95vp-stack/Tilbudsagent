@@ -4,6 +4,8 @@ import sqlite3
 import subprocess
 import getpass
 import os
+import time
+import sys
 from pathlib import Path
 from datetime import date
 
@@ -12,7 +14,7 @@ DATABASE = "data/priser.db"
 CACHE = Path("data/cache")
 LOGFIL = Path("data/api_forbrug.json")
 
-MAX_KALD = 15
+MAX_KALD = 20
 SIDE_STOERRELSE = 100
 
 BUTIKKER = ["rema1000", "meny", "netto", "lidl"]
@@ -165,6 +167,7 @@ def main():
     idag = date.today().isoformat()
     log = hent_log()
     brugte = log.get(idag, 0)
+    fejlbutikker = set()
     noegle = os.environ.get("PREJ_API_KEY")
 
     if os.environ.get("GITHUB_ACTIONS") == "true" and not noegle:
@@ -211,6 +214,7 @@ def main():
 
                 if data is None:
                     if brugte >= MAX_KALD:
+                        fejlbutikker.add(butik)
                         print("API-graense naaet.")
                         break
 
@@ -224,18 +228,57 @@ def main():
                     log[idag] = brugte
                     gem_json(LOGFIL, log)
 
-                    try:
-                        data = hent_fra_api(
-                            butik, side, noegle
-                        )
-                    except Exception as fejl:
-                        if str(fejl) == "API_KVOTE_OPBRUGT":
-                            print("Prej API-graense naaet. Stopper sikkert.")
-                            return
-                        print("API-fejl:", fejl)
+                    data = None
+
+                    for forsoeg in range(3):
+                        if forsoeg > 0:
+                            if brugte >= MAX_KALD:
+                                break
+                            brugte += 1
+                            log[idag] = brugte
+                            gem_json(LOGFIL, log)
+                            time.sleep(5 * forsoeg)
+
+                        try:
+                            data = hent_fra_api(
+                                butik, side, noegle
+                            )
+                            break
+
+                        except Exception as fejl:
+                            besked = str(fejl)
+
+                            if besked == "API_KVOTE_OPBRUGT":
+                                print("Prej-kvote opbrugt.")
+                                raise SystemExit(2)
+
+                            if "401" in besked or "403" in besked:
+                                print("API-adgang afvist.")
+                                raise SystemExit(3)
+
+                            if "curl: (6)" in besked:
+                                brugte -= 1
+                                log[idag] = brugte
+                                gem_json(LOGFIL, log)
+
+                            print("API-fejl:", besked)
+
+                    if data is None:
+                        fejlbutikker.add(butik)
+                        break
+
+                    if not isinstance(data, dict):
+                        fejlbutikker.add(butik)
+                        print("Ugyldigt API-svar.")
+                        break
+
+                    if not isinstance(data.get("offers"), list):
+                        fejlbutikker.add(butik)
+                        print("Tilbudsdata mangler.")
                         break
 
                     if data.get("as_of") != idag:
+                        fejlbutikker.add(butik)
                         print("API-data har forkert dato.")
                         break
 
@@ -251,6 +294,7 @@ def main():
                 datadato = data.get("as_of")
 
                 if datadato != idag:
+                    fejlbutikker.add(butik)
                     print("Data er ikke fra i dag.")
                     break
 
@@ -276,7 +320,12 @@ def main():
             print("Registreringer:", samlet)
 
         print()
-        print("FAERDIG")
+        if fejlbutikker:
+            print("STATUS: DELVIST GENNEMFOERT")
+            print("Ikke faerdige butikker:",
+                  ", ".join(sorted(fejlbutikker)))
+        else:
+            print("STATUS: SUCCESS")
         print("API-kald brugt af programmet:", brugte)
         print(
             "Priser i databasen:",
@@ -284,6 +333,9 @@ def main():
                 "SELECT COUNT(*) FROM priser"
             ).fetchone()[0]
         )
+
+        if fejlbutikker:
+            raise SystemExit(1)
 
     finally:
         db.close()
