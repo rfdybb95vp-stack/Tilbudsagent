@@ -1,0 +1,452 @@
+[
+  {
+    "produkt": "hakket_oksekoed",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2700,
+    "normalpris_oere": 4500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_oksekoed",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 4275,
+    "normalpris_oere": 4275,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_oksekoed",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 9450,
+    "normalpris_oere": 9450,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pasta",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1200,
+    "normalpris_oere": 1200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pasta",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 684,
+    "normalpris_oere": 1140,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pasta",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 2520,
+    "normalpris_oere": 2520,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakkede_tomater",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 900,
+    "normalpris_oere": 900,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakkede_tomater",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 513,
+    "normalpris_oere": 855,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakkede_tomater",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 1890,
+    "normalpris_oere": 1890,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "loeg",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1500,
+    "normalpris_oere": 1500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "loeg",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1425,
+    "normalpris_oere": 1425,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "loeg",
+    "butik": "lidl",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 1890,
+    "normalpris_oere": 3150,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gulerod",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1400,
+    "normalpris_oere": 1400,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gulerod",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1330,
+    "normalpris_oere": 1330,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gulerod",
+    "butik": "lidl",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 1764,
+    "normalpris_oere": 2940,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingebryst",
+    "butik": "rema1000",
+    "pakningsmaengde": 450,
+    "enhed": "g",
+    "pris_oere": 4500,
+    "normalpris_oere": 4500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingebryst",
+    "butik": "netto",
+    "pakningsmaengde": 450,
+    "enhed": "g",
+    "pris_oere": 4275,
+    "normalpris_oere": 4275,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingebryst",
+    "butik": "lidl",
+    "pakningsmaengde": 900,
+    "enhed": "g",
+    "pris_oere": 5670,
+    "normalpris_oere": 9450,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "ris",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 2200,
+    "normalpris_oere": 2200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "ris",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1254,
+    "normalpris_oere": 2090,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "ris",
+    "butik": "lidl",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 4620,
+    "normalpris_oere": 4620,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "broccoli",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1600,
+    "normalpris_oere": 1600,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "broccoli",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1520,
+    "normalpris_oere": 1520,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "broccoli",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 2016,
+    "normalpris_oere": 3360,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_grisekoed",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 2100,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_grisekoed",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 3325,
+    "normalpris_oere": 3325,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_grisekoed",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 7350,
+    "normalpris_oere": 7350,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kartofler",
+    "butik": "rema1000",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 2800,
+    "normalpris_oere": 2800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kartofler",
+    "butik": "netto",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 2660,
+    "normalpris_oere": 2660,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kartofler",
+    "butik": "lidl",
+    "pakningsmaengde": 4000,
+    "enhed": "g",
+    "pris_oere": 3528,
+    "normalpris_oere": 5880,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "havregryn",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1700,
+    "normalpris_oere": 1700,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "havregryn",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 1615,
+    "normalpris_oere": 1615,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "havregryn",
+    "butik": "lidl",
+    "pakningsmaengde": 2000,
+    "enhed": "g",
+    "pris_oere": 3570,
+    "normalpris_oere": 3570,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kidneyboenner",
+    "butik": "rema1000",
+    "pakningsmaengde": 240,
+    "enhed": "g",
+    "pris_oere": 1000,
+    "normalpris_oere": 1000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kidneyboenner",
+    "butik": "netto",
+    "pakningsmaengde": 240,
+    "enhed": "g",
+    "pris_oere": 570,
+    "normalpris_oere": 950,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kidneyboenner",
+    "butik": "lidl",
+    "pakningsmaengde": 480,
+    "enhed": "g",
+    "pris_oere": 2100,
+    "normalpris_oere": 2100,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmaelk",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1600,
+    "normalpris_oere": 1600,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmaelk",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1520,
+    "normalpris_oere": 1520,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmaelk",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 3360,
+    "normalpris_oere": 3360,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "grisekoed",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2280,
+    "normalpris_oere": 3800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "grisekoed",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 3610,
+    "normalpris_oere": 3610,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "grisekoed",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 7980,
+    "normalpris_oere": 7980,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "roede_linser",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 2400,
+    "normalpris_oere": 2400,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "roede_linser",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1368,
+    "normalpris_oere": 2280,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "roede_linser",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 5040,
+    "normalpris_oere": 5040,
+    "er_tilbud": false,
+    "syntetisk": true
+  }
+]

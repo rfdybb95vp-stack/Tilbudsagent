@@ -1,0 +1,247 @@
+{
+  "hakket_oksekoed": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 180,
+      "protein_g": 20,
+      "kulhydrat_g": 0,
+      "fedt_g": 11,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hakket_grisekoed": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 180,
+      "protein_g": 19,
+      "kulhydrat_g": 0,
+      "fedt_g": 11,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "grisekoed": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 145,
+      "protein_g": 21,
+      "kulhydrat_g": 0,
+      "fedt_g": 6,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kyllingebryst": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 110,
+      "protein_g": 23,
+      "kulhydrat_g": 0,
+      "fedt_g": 2,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "pasta": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 12,
+      "kulhydrat_g": 70,
+      "fedt_g": 2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "ris": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 7,
+      "kulhydrat_g": 78,
+      "fedt_g": 1,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "havregryn": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 370,
+      "protein_g": 13,
+      "kulhydrat_g": 59,
+      "fedt_g": 7,
+      "kostfibre_g": 10,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "roede_linser": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 340,
+      "protein_g": 25,
+      "kulhydrat_g": 52,
+      "fedt_g": 2,
+      "kostfibre_g": 11,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hakkede_tomater": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 25,
+      "protein_g": 1,
+      "kulhydrat_g": 4,
+      "fedt_g": 0.2,
+      "kostfibre_g": 1.5,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kidneyboenner": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 110,
+      "protein_g": 8,
+      "kulhydrat_g": 15,
+      "fedt_g": 0.5,
+      "kostfibre_g": 6,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kokosmaelk": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 180,
+      "protein_g": 2,
+      "kulhydrat_g": 3,
+      "fedt_g": 18,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "loeg": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 40,
+      "protein_g": 1,
+      "kulhydrat_g": 8,
+      "fedt_g": 0.1,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "gulerod": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 36,
+      "protein_g": 0.8,
+      "kulhydrat_g": 7,
+      "fedt_g": 0.2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kartofler": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 77,
+      "protein_g": 2,
+      "kulhydrat_g": 17,
+      "fedt_g": 0.1,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "broccoli": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 34,
+      "protein_g": 3,
+      "kulhydrat_g": 4,
+      "fedt_g": 0.4,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "laks": {
+    "kostkategorier": [
+      "fisk"
+    ]
+  },
+  "rejer": {
+    "kostkategorier": [
+      "skaldyr"
+    ]
+  },
+  "yoghurt": {
+    "kostkategorier": [
+      "syrnede_maelkeprodukter"
+    ]
+  },
+  "maelkeprodukt_test": {
+    "kostkategorier": [
+      "maelkeprodukter"
+    ]
+  }
+}

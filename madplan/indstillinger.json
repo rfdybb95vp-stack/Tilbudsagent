@@ -1,0 +1,44 @@
+{
+  "husstand": {
+    "voksne": 2,
+    "boern": 2
+  },
+  "madplan": {
+    "antal_dage": 7,
+    "maaltider": [
+      "aftensmad"
+    ],
+    "budget_kr": null,
+    "maks_butikker": null,
+    "maks_tilberedningstid_min": null,
+    "undgaa": [
+      "fisk",
+      "skaldyr",
+      "syrnede_maelkeprodukter"
+    ],
+    "allergier": [],
+    "minimum_forskellige_retter": 7,
+    "kostfilter_aktivt": true
+  },
+  "optimering": {
+    "minimer_indkoebspris": true,
+    "beregn_hele_pakker": true,
+    "genbrug_ingredienser": true,
+    "minimer_madspild": true,
+    "medtag_normalpriser": true,
+    "medtag_tilbudspriser": true,
+    "kontroller_tilbudsperiode": true,
+    "medtag_ernaering": true
+  },
+  "butikker": [
+    "rema1000",
+    "netto",
+    "lidl",
+    "365discount",
+    "meny",
+    "fotex",
+    "bilka",
+    "kvickly",
+    "superbrugsen"
+  ]
+}

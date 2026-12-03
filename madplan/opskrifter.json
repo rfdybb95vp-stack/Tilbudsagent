@@ -1,0 +1,249 @@
+[
+  {
+    "id": 1,
+    "navn": "Pasta med koedsovs",
+    "portioner": 4,
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "pasta",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 150,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "pasta_koedsovs"
+  },
+  {
+    "id": 2,
+    "navn": "Kylling med ris og broccoli",
+    "portioner": 4,
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 400,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "kylling_ris"
+  },
+  {
+    "id": 3,
+    "navn": "Frikadeller med kartofler",
+    "portioner": 4,
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "hakket_grisekoed",
+        "maengde": 500,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "havregryn",
+        "maengde": 50,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "frikadeller"
+  },
+  {
+    "id": 4,
+    "navn": "Chili con carne",
+    "portioner": 4,
+    "tid_min": 35,
+    "ingredienser": [
+      {
+        "produkt": "hakket_oksekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kidneyboenner",
+        "maengde": 240,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 250,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "chili_con_carne"
+  },
+  {
+    "id": 5,
+    "navn": "Kylling i karry",
+    "portioner": 4,
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "ris",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kokosmaelk",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 200,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "kylling_karry"
+  },
+  {
+    "id": 6,
+    "navn": "Biksemad",
+    "portioner": 4,
+    "tid_min": 30,
+    "ingredienser": [
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "grisekoed",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 150,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "biksemad"
+  },
+  {
+    "id": 7,
+    "navn": "Pasta med linser og tomat",
+    "portioner": 4,
+    "tid_min": 25,
+    "ingredienser": [
+      {
+        "produkt": "pasta",
+        "maengde": 350,
+        "enhed": "g"
+      },
+      {
+        "produkt": "roede_linser",
+        "maengde": 200,
+        "enhed": "g"
+      },
+      {
+        "produkt": "hakkede_tomater",
+        "maengde": 400,
+        "enhed": "g"
+      },
+      {
+        "produkt": "loeg",
+        "maengde": 100,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 200,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "pasta_linser"
+  },
+  {
+    "id": 8,
+    "navn": "Kylling med ovnkartofler",
+    "portioner": 4,
+    "tid_min": 40,
+    "ingredienser": [
+      {
+        "produkt": "kyllingebryst",
+        "maengde": 450,
+        "enhed": "g"
+      },
+      {
+        "produkt": "kartofler",
+        "maengde": 800,
+        "enhed": "g"
+      },
+      {
+        "produkt": "gulerod",
+        "maengde": 300,
+        "enhed": "g"
+      },
+      {
+        "produkt": "broccoli",
+        "maengde": 300,
+        "enhed": "g"
+      }
+    ],
+    "opskriftsfamilie": "kylling_ovnkartofler"
+  }
+]
