@@ -40,3 +40,12 @@ jobs:
         run: |
           curl --fail --silent --show-error --max-time 30 -I https://api.prej.app/openapi.json
 
+      - name: Test autentificeret API-adgang
+        env:
+          PREJ_API_KEY: ${{ secrets.PREJ_API_KEY }}
+        run: |
+          curl --fail --silent --show-error --max-time 30 \
+            -H "Authorization: Bearer $PREJ_API_KEY" \
+            "https://api.prej.app/v1/offers?chain=rema1000&limit=1" \
+            -o /tmp/prej_test.json
+          python -c "import json; d=json.load(open('/tmp/prej_test.json')); assert d.get('offers'), 'Ingen tilbud modtaget'; print('API-adgang OK'); print('Tilbud i alt:', d.get('total')); print('Datadato:', d.get('as_of'))"
