@@ -14,7 +14,10 @@ venv/
 
 # Tilbudsaviser og lokale data
 aviser/
-data/
+data/*
+!data/prej/
+data/prej/*
+!data/prej/produktkandidater.json
 
 # Sikkerhedskopier
 *_backup.py

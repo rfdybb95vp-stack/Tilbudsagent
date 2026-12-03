@@ -1,0 +1,2451 @@
+{
+  "aeble": {
+    "soegning": "æble",
+    "produkt_ids": [],
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "æble"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 2,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "aeg": {
+    "soegning": "æg",
+    "produkt_ids": [],
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "æg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 2,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "aerter": {
+    "soegning": "ærter",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "ærter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "agurk": {
+    "soegning": "agurk",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "agurk"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "ananas": {
+    "soegning": "ananas",
+    "produkt_ids": [],
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "ananas"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 2,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "asparges": {
+    "soegning": "asparges",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "asparges"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "aubergine": {
+    "soegning": "aubergine",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "aubergine"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "avocado": {
+    "soegning": "avocado",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "avocado"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "bacon": {
+    "soegning": "bacon",
+    "produkt_ids": [],
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "bacon"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 2,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "bagepulver": {
+    "soegning": "bagepulver",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "bagepulver"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "balsamico": {
+    "soegning": "balsamico",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "balsamico"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "basilikum": {
+    "soegning": "basilikum",
+    "produkt_ids": [],
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "basilikum"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 2,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "belugalinser": {
+    "soegning": "belugalinser",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "belugalinser"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "blomkaal": {
+    "soegning": "blomkål",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "blomkål"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "broccoli": {
+    "soegning": "broccoli",
+    "produkt_ids": [],
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-03",
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "broccoli"
+    ],
+    "soegeindeks": 1,
+    "naeste_side": 1,
+    "soegning_faerdig": true,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 1
+  },
+  "bulgur": {
+    "soegning": "bulgur",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "bulgur"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "burgerboller": {
+    "soegning": "burgerboller",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "burgerboller"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "butterdej": {
+    "soegning": "butterdej",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "butterdej"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "cashewnoedder": {
+    "soegning": "cashewnødder",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "cashewnødder"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "champignon": {
+    "soegning": "champignon",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "champignon"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "champignon_brune": {
+    "soegning": "brune champignon",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "brune champignon"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "chili": {
+    "soegning": "stødt chili",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "stødt chili"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "citron": {
+    "soegning": "citron",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "citron"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "couscous": {
+    "soegning": "couscous",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "couscous"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "dild": {
+    "soegning": "dild",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "dild"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "edamame": {
+    "soegning": "edamamebønner",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "edamamebønner"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "filodej": {
+    "soegning": "filodej",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "filodej"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "flaeskesteg": {
+    "soegning": "flæskesteg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "flæskesteg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "floede": {
+    "soegning": "piskefløde",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "piskefløde"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "foraarsloeg": {
+    "soegning": "forårsløg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "forårsløg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "gaer": {
+    "soegning": "gær",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "gær"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "graeskar": {
+    "soegning": "græskar",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "græskar"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "grisekoed": {
+    "soegning": "svinekød i tern",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "svinekød i tern"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "groenkaal": {
+    "soegning": "grønkål",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "grønkål"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "groenne_linser": {
+    "soegning": "grønne linser",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "grønne linser"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "gule_aerter": {
+    "soegning": "gule ærter",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "gule ærter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "gulerod": {
+    "soegning": "gulerødder",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "gulerødder",
+      "gulerod"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "gurkemeje": {
+    "soegning": "gurkemeje",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "gurkemeje"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hakkede_tomater": {
+    "soegning": "hakkede tomater",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hakkede tomater"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hakket_grisekoed": {
+    "soegning": "hakket grisekød",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hakket grisekød",
+      "hakket svinekød"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hakket_kalkun": {
+    "soegning": "hakket kalkun",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hakket kalkun"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hakket_kylling": {
+    "soegning": "hakket kylling",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hakket kylling"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hakket_oksekoed": {
+    "soegning": "hakket oksekød",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hakket oksekød"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": "koed-og-fisk",
+    "underkategori": "oksekoed",
+    "under_underkategori": "hakket-oksekoed",
+    "soegeforsog": 0
+  },
+  "havregryn": {
+    "soegning": "havregryn",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "havregryn"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "honning": {
+    "soegning": "honning",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "honning"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hvedemel": {
+    "soegning": "hvedemel",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hvedemel"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hvide_boenner": {
+    "soegning": "hvide bønner",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hvide bønner"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hvidkaal": {
+    "soegning": "hvidkål",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hvidkål"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "hvidloeg": {
+    "soegning": "hvidløg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "hvidløg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "ingefaer": {
+    "soegning": "ingefær",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "ingefær"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kalkunbryst": {
+    "soegning": "kalkunbryst",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kalkunbryst"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kanel": {
+    "soegning": "kanel",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kanel"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kapers": {
+    "soegning": "kapers",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kapers"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "karry": {
+    "soegning": "karry",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "karry"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kartofler": {
+    "soegning": "kartofler",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kartofler"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kidneyboenner": {
+    "soegning": "kidneybønner",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kidneybønner"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kikaerter": {
+    "soegning": "kikærter",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kikærter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kokosmaelk": {
+    "soegning": "kokosmælk",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kokosmælk"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kokosmel": {
+    "soegning": "revet kokos",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "revet kokos"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "koriander": {
+    "soegning": "koriander",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "koriander"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kyllingebryst": {
+    "soegning": "kyllingebrystfilet",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kyllingebrystfilet",
+      "kyllingebryst"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "kyllingelaar": {
+    "soegning": "kyllingelår",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "kyllingelår",
+      "kyllingeunderlår"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "lasagneplader": {
+    "soegning": "lasagneplader",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "lasagneplader"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "lime": {
+    "soegning": "lime",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "lime"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "loeg": {
+    "soegning": "gule løg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "gule løg",
+      "løg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "maelk": {
+    "soegning": "mælk",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "mælk"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "majs": {
+    "soegning": "majs på dåse",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "majs på dåse"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "mandler": {
+    "soegning": "mandler",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "mandler"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "mango": {
+    "soegning": "mango",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "mango"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "mozzarella": {
+    "soegning": "mozzarella",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "mozzarella"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "naanbroed": {
+    "soegning": "naanbrød",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "naanbrød",
+      "naan"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "nudler": {
+    "soegning": "nudler",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "nudler"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "oksebov": {
+    "soegning": "oksebov",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "oksebov"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "oksebsteak": {
+    "soegning": "oksesteak",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "oksesteak",
+      "oksebøf"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "oksekoed_i_tern": {
+    "soegning": "oksekød i tern",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "oksekød i tern"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "oliven": {
+    "soegning": "oliven",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "oliven"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "oregano": {
+    "soegning": "oregano",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "oregano"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "pak_choi": {
+    "soegning": "pak choi",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "pak choi",
+      "pak choy"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "paprika": {
+    "soegning": "paprika",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "paprika"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "parmesan": {
+    "soegning": "parmesan",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "parmesan"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "pasta": {
+    "soegning": "pasta",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "pasta",
+      "spaghetti",
+      "penne"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "pastinak": {
+    "soegning": "pastinak",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "pastinak"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "peanutbutter": {
+    "soegning": "peanutbutter",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "peanutbutter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "peber": {
+    "soegning": "sort peber",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "sort peber"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "peberfrugt": {
+    "soegning": "peberfrugt",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "peberfrugt",
+      "peberfrugter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "perlebyg": {
+    "soegning": "perlebyg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "perlebyg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "persille": {
+    "soegning": "persille",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "persille"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "pitabroed": {
+    "soegning": "pitabrød",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "pitabrød"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "poelser": {
+    "soegning": "pølser",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "pølser"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "porre": {
+    "soegning": "porre",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "porre"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "quinoa": {
+    "soegning": "quinoa",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "quinoa"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "radiser": {
+    "soegning": "radiser",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "radiser"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "rapsolie": {
+    "soegning": "rapsolie",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rapsolie"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "rasp": {
+    "soegning": "rasp",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rasp"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "revet_ost": {
+    "soegning": "revet ost",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "revet ost"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "ris": {
+    "soegning": "ris",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "ris",
+      "basmatiris",
+      "jasminris"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "risnudler": {
+    "soegning": "risnudler",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "risnudler"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "risottoris": {
+    "soegning": "risottoris",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "risottoris"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "roedbede": {
+    "soegning": "rødbede",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rødbede"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "roede_linser": {
+    "soegning": "røde linser",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "røde linser"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "roedloeg": {
+    "soegning": "rødløg",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rødløg"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "rosenkaal": {
+    "soegning": "rosenkål",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rosenkål"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "rosmarin": {
+    "soegning": "rosmarin",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rosmarin"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "rugbroed": {
+    "soegning": "rugbrød",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "rugbrød"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "salat": {
+    "soegning": "salat",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "salat"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "salt": {
+    "soegning": "fint salt",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "fint salt"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "selleri": {
+    "soegning": "knoldselleri",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "knoldselleri"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "sennep": {
+    "soegning": "sennep",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "sennep"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "sesamfroe": {
+    "soegning": "sesamfrø",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "sesamfrø"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "skinke": {
+    "soegning": "skinke",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "skinke"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "smoer": {
+    "soegning": "smør",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "smør"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "soed_kartoffel": {
+    "soegning": "søde kartofler",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "søde kartofler",
+      "sød kartoffel"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "sojasauce": {
+    "soegning": "sojasauce",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "sojasauce"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "soltoerrede_tomater": {
+    "soegning": "soltørrede tomater",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "soltørrede tomater"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "sorte_boenner": {
+    "soegning": "sorte bønner",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "sorte bønner"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "spidskaal": {
+    "soegning": "spidskål",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "spidskål"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "spidskommen": {
+    "soegning": "spidskommen",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "spidskommen"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "spinat": {
+    "soegning": "spinat",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "spinat"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "squash": {
+    "soegning": "squash",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "squash"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "svinekoteletter": {
+    "soegning": "svinekoteletter",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "svinekoteletter"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "svinemoerbrad": {
+    "soegning": "svinemørbrad",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "svinemørbrad"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "svinenakke": {
+    "soegning": "svinenakke",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "svinenakke",
+      "nakkefilet"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "tahin": {
+    "soegning": "tahin",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "tahin",
+      "tahini"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "timian": {
+    "soegning": "timian",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "timian"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "tofu": {
+    "soegning": "tofu",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "tofu"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "tomat": {
+    "soegning": "tomat",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "tomat"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "tomatpure": {
+    "soegning": "tomatpuré",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "tomatpuré",
+      "tomatpure"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  },
+  "tortilla": {
+    "soegning": "tortilla",
+    "produkt_ids": [],
+    "status": "afventer",
+    "seneste_soegning": null,
+    "seneste_prisopdatering": null,
+    "godkendte_produkter": [],
+    "afviste_produkter": [],
+    "soegeord": [
+      "tortilla"
+    ],
+    "soegeindeks": 0,
+    "naeste_side": 1,
+    "soegning_faerdig": false,
+    "kategori": null,
+    "underkategori": null,
+    "under_underkategori": null,
+    "soegeforsog": 0
+  }
+}
