@@ -1,0 +1,60 @@
+name: Madplansagent Cloud
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: madplansagent
+  cancel-in-progress: false
+
+jobs:
+  madplan-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      TZ: Europe/Copenhagen
+
+    steps:
+      - name: Hent programkode
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer afhaengigheder
+        run: python -m pip install -r requirements.txt
+
+      - name: Generer madplan
+        run: python -m madplan.koer_madplan
+
+      - name: Valider madplan
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          resultat = json.loads(
+              Path("data/madplan/seneste_testmadplan.json").read_text()
+          )
+
+          assert len(resultat["retter"]) == 7
+          assert resultat["optimal"] is True
+          assert resultat["optimeringsmotor"] == "MILP"
+          assert resultat["produktion"] is False
+          assert resultat["indkoeb"]["samlet_pris_oere"] == 31463
+
+          print("SUCCESS: Madplansagent fungerer i skyen")
+          PY
+
+      - name: Gem madplan som download
+        uses: actions/upload-artifact@v4
+        with:
+          name: ugens-testmadplan
+          path: data/madplan/
+          retention-days: 7
