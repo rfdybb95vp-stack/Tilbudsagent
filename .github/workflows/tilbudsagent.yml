@@ -1,0 +1,42 @@
+name: Tilbudsagent Cloud
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tilbudsagent
+  cancel-in-progress: false
+
+jobs:
+  cloud-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Hent programkode
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Kontroller Python-kode
+        run: |
+          python -m py_compile opdater_tilbud.py
+          python -m py_compile opret_prisdatabase.py
+          python -m py_compile soeg_tilbud.py
+
+      - name: Kontroller API-noegle
+        env:
+          PREJ_API_KEY: ${{ secrets.PREJ_API_KEY }}
+        run: |
+          python -c "import os; assert os.environ.get('PREJ_API_KEY'), 'API-noegle mangler'; print('API-noegle tilgaengelig')"
+
+      - name: Test forbindelse til Prej
+        run: |
+          curl --fail --silent --show-error --max-time 30 -I https://api.prej.app/openapi.json
+
