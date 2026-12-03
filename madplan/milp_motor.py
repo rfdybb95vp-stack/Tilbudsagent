@@ -6,7 +6,7 @@ from madplan.indkoeb import samlet_behov
 
 def optimer_milp(opskrifter, priser, dage=7,
                  maks_butikker=None, lager=None,
-                 butiksomkostning_oere=0):
+                 butiksomkostning_oere=0, kategorikrav=None):
 
     lager = lager or {}
     if butiksomkostning_oere < 0:
@@ -68,7 +68,19 @@ def optimer_milp(opskrifter, priser, dage=7,
 
     c[nr + npakker:] = butiksomkostning_oere
 
-    antal_raekker = 2 + len(produkter) + npakker + len(familier)
+    kategorikrav = kategorikrav or {}
+
+    for kategori, krav in kategorikrav.items():
+        minimum = krav.get("min", 0)
+        maksimum = krav.get("maks", dage)
+
+        if not 0 <= minimum <= maksimum <= dage:
+            raise ValueError("Ugyldigt kategorikrav: " + kategori)
+
+    antal_raekker = (
+        2 + len(produkter) + npakker
+        + len(familier) + len(kategorikrav)
+    )
 
     A = lil_matrix((antal_raekker, n))
     nedre = np.full(antal_raekker, -np.inf)
@@ -106,6 +118,16 @@ def optimer_milp(opskrifter, priser, dage=7,
         for i in indeks:
             A[r, i] = 1
         oevre[r] = 1
+
+    for k, (kategori, krav) in enumerate(kategorikrav.items()):
+        r = 2 + len(produkter) + npakker + len(familier) + k
+
+        for i, ret in enumerate(opskrifter):
+            if ret.get("hovedkategori") == kategori:
+                A[r, i] = 1
+
+        nedre[r] = krav.get("min", 0)
+        oevre[r] = krav.get("maks", dage)
 
     resultat = milp(
         c=c,

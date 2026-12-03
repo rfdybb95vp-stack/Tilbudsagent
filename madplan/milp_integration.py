@@ -7,7 +7,7 @@ from madplan.lager import fratraek_lager
 
 def optimer_uge_milp(opskrifter, priser, dage,
                      maks_butikker, lager=None,
-                     butiksomkostning_oere=0):
+                     butiksomkostning_oere=0, kategorikrav=None):
 
     resultat = optimer_milp(
         opskrifter,
@@ -15,7 +15,8 @@ def optimer_uge_milp(opskrifter, priser, dage,
         dage=dage,
         maks_butikker=maks_butikker,
         lager=lager,
-        butiksomkostning_oere=butiksomkostning_oere
+        butiksomkostning_oere=butiksomkostning_oere,
+        kategorikrav=kategorikrav
     )
 
     behov, anvendt_lager = fratraek_lager(

@@ -243,5 +243,725 @@
     "kostkategorier": [
       "maelkeprodukter"
     ]
+  },
+  "rapsolie": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 884,
+      "protein_g": 0,
+      "kulhydrat_g": 0,
+      "fedt_g": 100,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "salt": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 0,
+      "protein_g": 0,
+      "kulhydrat_g": 0,
+      "fedt_g": 0,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "peber": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 251,
+      "protein_g": 10,
+      "kulhydrat_g": 39,
+      "fedt_g": 3.3,
+      "kostfibre_g": 25,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hvidloeg": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 149,
+      "protein_g": 6.4,
+      "kulhydrat_g": 33,
+      "fedt_g": 0.5,
+      "kostfibre_g": 2.1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "karry": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 325,
+      "protein_g": 14,
+      "kulhydrat_g": 26,
+      "fedt_g": 14,
+      "kostfibre_g": 33,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "paprika": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 282,
+      "protein_g": 14,
+      "kulhydrat_g": 19,
+      "fedt_g": 13,
+      "kostfibre_g": 35,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "spidskommen": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 375,
+      "protein_g": 18,
+      "kulhydrat_g": 34,
+      "fedt_g": 22,
+      "kostfibre_g": 11,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "aeg": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 143,
+      "protein_g": 13,
+      "kulhydrat_g": 0.7,
+      "fedt_g": 9.5,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kyllingelaar": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 160,
+      "protein_g": 19,
+      "kulhydrat_g": 0,
+      "fedt_g": 9,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hakket_kylling": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 145,
+      "protein_g": 19,
+      "kulhydrat_g": 0,
+      "fedt_g": 7,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "oksekoed_i_tern": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 150,
+      "protein_g": 21,
+      "kulhydrat_g": 0,
+      "fedt_g": 7,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "bacon": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 300,
+      "protein_g": 17,
+      "kulhydrat_g": 1,
+      "fedt_g": 25,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "skinke": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 110,
+      "protein_g": 19,
+      "kulhydrat_g": 1,
+      "fedt_g": 3,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "svinemoerbrad": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 120,
+      "protein_g": 22,
+      "kulhydrat_g": 0,
+      "fedt_g": 3,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "poelser": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 250,
+      "protein_g": 12,
+      "kulhydrat_g": 4,
+      "fedt_g": 21,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "kikaerter": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 130,
+      "protein_g": 7,
+      "kulhydrat_g": 18,
+      "fedt_g": 3,
+      "kostfibre_g": 6,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "sorte_boenner": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 110,
+      "protein_g": 8,
+      "kulhydrat_g": 15,
+      "fedt_g": 1,
+      "kostfibre_g": 7,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hvide_boenner": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 110,
+      "protein_g": 7,
+      "kulhydrat_g": 16,
+      "fedt_g": 1,
+      "kostfibre_g": 6,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "groenne_linser": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 340,
+      "protein_g": 24,
+      "kulhydrat_g": 52,
+      "fedt_g": 2,
+      "kostfibre_g": 11,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "tofu": {
+    "opbevaringskategori": "koel",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 120,
+      "protein_g": 13,
+      "kulhydrat_g": 2,
+      "fedt_g": 7,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "peberfrugt": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 30,
+      "protein_g": 1,
+      "kulhydrat_g": 5,
+      "fedt_g": 0.3,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "squash": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 17,
+      "protein_g": 1.2,
+      "kulhydrat_g": 2,
+      "fedt_g": 0.3,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "aubergine": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 25,
+      "protein_g": 1,
+      "kulhydrat_g": 4,
+      "fedt_g": 0.2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "champignon": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 22,
+      "protein_g": 3,
+      "kulhydrat_g": 1,
+      "fedt_g": 0.3,
+      "kostfibre_g": 1,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "blomkaal": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 25,
+      "protein_g": 2,
+      "kulhydrat_g": 3,
+      "fedt_g": 0.3,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "spinat": {
+    "opbevaringskategori": "frost",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 23,
+      "protein_g": 3,
+      "kulhydrat_g": 1,
+      "fedt_g": 0.4,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "aerter": {
+    "opbevaringskategori": "frost",
+    "fryseegnet": true,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 80,
+      "protein_g": 5,
+      "kulhydrat_g": 11,
+      "fedt_g": 0.5,
+      "kostfibre_g": 5,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "majs": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 85,
+      "protein_g": 3,
+      "kulhydrat_g": 14,
+      "fedt_g": 1.5,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "porre": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 31,
+      "protein_g": 1.5,
+      "kulhydrat_g": 5,
+      "fedt_g": 0.3,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hvidkaal": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 25,
+      "protein_g": 1.3,
+      "kulhydrat_g": 4,
+      "fedt_g": 0.1,
+      "kostfibre_g": 2.5,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "spidskaal": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 25,
+      "protein_g": 1.5,
+      "kulhydrat_g": 4,
+      "fedt_g": 0.2,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "soed_kartoffel": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 86,
+      "protein_g": 1.6,
+      "kulhydrat_g": 17,
+      "fedt_g": 0.1,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "tomat": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 18,
+      "protein_g": 0.9,
+      "kulhydrat_g": 3,
+      "fedt_g": 0.2,
+      "kostfibre_g": 1.2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "agurk": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 15,
+      "protein_g": 0.7,
+      "kulhydrat_g": 2,
+      "fedt_g": 0.1,
+      "kostfibre_g": 0.7,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "salat": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 15,
+      "protein_g": 1.4,
+      "kulhydrat_g": 2,
+      "fedt_g": 0.2,
+      "kostfibre_g": 1.3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "couscous": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 360,
+      "protein_g": 12,
+      "kulhydrat_g": 72,
+      "fedt_g": 2,
+      "kostfibre_g": 5,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "bulgur": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 340,
+      "protein_g": 12,
+      "kulhydrat_g": 64,
+      "fedt_g": 1.5,
+      "kostfibre_g": 12,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "nudler": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 11,
+      "kulhydrat_g": 70,
+      "fedt_g": 2,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "tortilla": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 310,
+      "protein_g": 8,
+      "kulhydrat_g": 52,
+      "fedt_g": 8,
+      "kostfibre_g": 4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "pitabroed": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 270,
+      "protein_g": 9,
+      "kulhydrat_g": 52,
+      "fedt_g": 2,
+      "kostfibre_g": 4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "hvedemel": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 350,
+      "protein_g": 10,
+      "kulhydrat_g": 72,
+      "fedt_g": 1.5,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "rasp": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 360,
+      "protein_g": 12,
+      "kulhydrat_g": 70,
+      "fedt_g": 3,
+      "kostfibre_g": 4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "tomatpure": {
+    "opbevaringskategori": "konserves",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 80,
+      "protein_g": 4,
+      "kulhydrat_g": 14,
+      "fedt_g": 0.5,
+      "kostfibre_g": 4,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "sojasauce": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 53,
+      "protein_g": 8,
+      "kulhydrat_g": 4,
+      "fedt_g": 0,
+      "kostfibre_g": 0,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "ingefaer": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 80,
+      "protein_g": 1.8,
+      "kulhydrat_g": 16,
+      "fedt_g": 0.8,
+      "kostfibre_g": 2,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "citron": {
+    "opbevaringskategori": "groentsag",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": false,
+    "kraever_holdbarhedskontrol": true,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 29,
+      "protein_g": 1,
+      "kulhydrat_g": 6,
+      "fedt_g": 0.3,
+      "kostfibre_g": 3,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "oregano": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 265,
+      "protein_g": 9,
+      "kulhydrat_g": 26,
+      "fedt_g": 4,
+      "kostfibre_g": 43,
+      "datakvalitet": "foreloebigt_estimat"
+    }
+  },
+  "basilikum": {
+    "opbevaringskategori": "toervare",
+    "fryseegnet": false,
+    "kan_overfoeres_til_naeste_uge": true,
+    "kraever_holdbarhedskontrol": false,
+    "kostkategorier": [],
+    "ernaering_pr_100g": {
+      "kcal": 233,
+      "protein_g": 23,
+      "kulhydrat_g": 10,
+      "fedt_g": 4,
+      "kostfibre_g": 38,
+      "datakvalitet": "foreloebigt_estimat"
+    }
   }
 }

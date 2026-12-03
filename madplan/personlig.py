@@ -53,7 +53,8 @@ def personlig_madplan(opskrifter, priser, krav, lager=None):
     resultat = optimer_uge_milp(
         opskrifter, priser, dage,
         maks_butikker, lager=lager,
-        butiksomkostning_oere=krav.get("butiksomkostning_oere", 0)
+        butiksomkostning_oere=krav.get("butiksomkostning_oere", 0),
+        kategorikrav=krav.get("kategorikrav", {})
     )
 
     pris = resultat["indkoeb"]["samlet_pris_oere"]
