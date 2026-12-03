@@ -18,7 +18,12 @@
     ],
     "allergier": [],
     "minimum_forskellige_retter": 7,
-    "kostfilter_aktivt": true
+    "kostfilter_aktivt": true,
+    "variation": {
+      "strategi": "billigst",
+      "historik_uger": 2,
+      "maks_merpris_oere": 3000
+    }
   },
   "optimering": {
     "minimer_indkoebspris": true,

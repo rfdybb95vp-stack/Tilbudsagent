@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 from datetime import datetime
-from madplan.personlig import personlig_madplan
+from madplan.ugeplan import generer_ugeplan
 from madplan.indkoeb import hent_opskrifter
 from madplan.lager import hent_lager
 from madplan.rester import beregn_rester
@@ -23,7 +23,7 @@ def main():
     opskrifter = hent_opskrifter()
     lager = hent_lager()
 
-    resultat = personlig_madplan(
+    resultat = generer_ugeplan(
         opskrifter, priser, krav, lager=lager
     )
 

@@ -6,7 +6,7 @@ from madplan.indkoeb import samlet_behov
 
 def optimer_milp(opskrifter, priser, dage=7,
                  maks_butikker=None, lager=None,
-                 butiksomkostning_oere=0, kategorikrav=None):
+                 butiksomkostning_oere=0, kategorikrav=None, tidligere_ids=None, maks_gentagelser=None):
 
     lager = lager or {}
     if butiksomkostning_oere < 0:
@@ -82,6 +82,13 @@ def optimer_milp(opskrifter, priser, dage=7,
         + len(familier) + len(kategorikrav)
     )
 
+    tidligere_ids = set(tidligere_ids or [])
+
+    if maks_gentagelser is not None:
+        if not 0 <= maks_gentagelser <= dage:
+            raise ValueError("Ugyldigt antal gentagelser")
+        antal_raekker += 1
+
     A = lil_matrix((antal_raekker, n))
     nedre = np.full(antal_raekker, -np.inf)
     oevre = np.full(antal_raekker, np.inf)
@@ -128,6 +135,15 @@ def optimer_milp(opskrifter, priser, dage=7,
 
         nedre[r] = krav.get("min", 0)
         oevre[r] = krav.get("maks", dage)
+
+    if maks_gentagelser is not None:
+        r = antal_raekker - 1
+
+        for i, ret in enumerate(opskrifter):
+            if ret["id"] in tidligere_ids:
+                A[r, i] = 1
+
+        oevre[r] = maks_gentagelser
 
     resultat = milp(
         c=c,

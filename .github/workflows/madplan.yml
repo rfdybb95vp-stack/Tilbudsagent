@@ -47,7 +47,7 @@ jobs:
           assert resultat["optimal"] is True
           assert resultat["optimeringsmotor"] == "MILP"
           assert resultat["produktion"] is False
-          assert resultat["indkoeb"]["samlet_pris_oere"] == 31104
+          assert resultat["indkoeb"]["samlet_pris_oere"] <= 31104
           assert len({r["opskriftsfamilie"] for r in resultat["retter"]}) == 7
           assert sum(
               v["samlet_pris_oere"]

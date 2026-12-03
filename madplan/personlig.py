@@ -54,7 +54,9 @@ def personlig_madplan(opskrifter, priser, krav, lager=None):
         opskrifter, priser, dage,
         maks_butikker, lager=lager,
         butiksomkostning_oere=krav.get("butiksomkostning_oere", 0),
-        kategorikrav=krav.get("kategorikrav", {})
+        kategorikrav=krav.get("kategorikrav", {}),
+        tidligere_ids=krav.get("tidligere_ids"),
+        maks_gentagelser=krav.get("maks_gentagelser")
     )
 
     pris = resultat["indkoeb"]["samlet_pris_oere"]
