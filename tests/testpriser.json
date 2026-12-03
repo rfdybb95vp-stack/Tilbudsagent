@@ -2788,5 +2788,1205 @@
     "normalpris_oere": 1600,
     "er_tilbud": true,
     "syntetisk": true
+  },
+  {
+    "produkt": "kalkunbryst",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 4500,
+    "normalpris_oere": 4500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kalkunbryst",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 3825,
+    "normalpris_oere": 4500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kalkunbryst",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 4050,
+    "normalpris_oere": 4500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_kalkun",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 3500,
+    "normalpris_oere": 3500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_kalkun",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2975,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hakket_kalkun",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 3150,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebov",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 6500,
+    "normalpris_oere": 6500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebov",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 5525,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebov",
+    "butik": "lidl",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 5850,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebsteak",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 8500,
+    "normalpris_oere": 8500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebsteak",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 7225,
+    "normalpris_oere": 8500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oksebsteak",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 7650,
+    "normalpris_oere": 8500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinekoteletter",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 4000,
+    "normalpris_oere": 4000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinekoteletter",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 3400,
+    "normalpris_oere": 4000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinekoteletter",
+    "butik": "lidl",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 3600,
+    "normalpris_oere": 4000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "flaeskesteg",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 6500,
+    "normalpris_oere": 6500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "flaeskesteg",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 5525,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "flaeskesteg",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 5850,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinenakke",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 6500,
+    "normalpris_oere": 6500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinenakke",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 5525,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "svinenakke",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 5850,
+    "normalpris_oere": 6500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingevinger",
+    "butik": "rema1000",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 3500,
+    "normalpris_oere": 3500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingevinger",
+    "butik": "netto",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 2975,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kyllingevinger",
+    "butik": "lidl",
+    "pakningsmaengde": 800,
+    "enhed": "g",
+    "pris_oere": 3150,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hel_kylling",
+    "butik": "rema1000",
+    "pakningsmaengde": 1400,
+    "enhed": "g",
+    "pris_oere": 6000,
+    "normalpris_oere": 6000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hel_kylling",
+    "butik": "netto",
+    "pakningsmaengde": 1400,
+    "enhed": "g",
+    "pris_oere": 5100,
+    "normalpris_oere": 6000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "hel_kylling",
+    "butik": "lidl",
+    "pakningsmaengde": 1400,
+    "enhed": "g",
+    "pris_oere": 5400,
+    "normalpris_oere": 6000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "edamame",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2400,
+    "normalpris_oere": 2400,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "edamame",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2040,
+    "normalpris_oere": 2400,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "edamame",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2160,
+    "normalpris_oere": 2400,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gule_aerter",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 2000,
+    "normalpris_oere": 2000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gule_aerter",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1700,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gule_aerter",
+    "butik": "lidl",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "belugalinser",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2600,
+    "normalpris_oere": 2600,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "belugalinser",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2210,
+    "normalpris_oere": 2600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "belugalinser",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2340,
+    "normalpris_oere": 2600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "perlebyg",
+    "butik": "rema1000",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 2200,
+    "normalpris_oere": 2200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "perlebyg",
+    "butik": "netto",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1870,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "perlebyg",
+    "butik": "lidl",
+    "pakningsmaengde": 500,
+    "enhed": "g",
+    "pris_oere": 1980,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "quinoa",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 3000,
+    "normalpris_oere": 3000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "quinoa",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2550,
+    "normalpris_oere": 3000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "quinoa",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2700,
+    "normalpris_oere": 3000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "risnudler",
+    "butik": "rema1000",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "risnudler",
+    "butik": "netto",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "risnudler",
+    "butik": "lidl",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tortillachips",
+    "butik": "rema1000",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tortillachips",
+    "butik": "netto",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tortillachips",
+    "butik": "lidl",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "butterdej",
+    "butik": "rema1000",
+    "pakningsmaengde": 275,
+    "enhed": "g",
+    "pris_oere": 2200,
+    "normalpris_oere": 2200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "butterdej",
+    "butik": "netto",
+    "pakningsmaengde": 275,
+    "enhed": "g",
+    "pris_oere": 1870,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "butterdej",
+    "butik": "lidl",
+    "pakningsmaengde": 275,
+    "enhed": "g",
+    "pris_oere": 1980,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "filodej",
+    "butik": "rema1000",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 2200,
+    "normalpris_oere": 2200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "filodej",
+    "butik": "netto",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1870,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "filodej",
+    "butik": "lidl",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1980,
+    "normalpris_oere": 2200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "naanbroed",
+    "butik": "rema1000",
+    "pakningsmaengde": 260,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "naanbroed",
+    "butik": "netto",
+    "pakningsmaengde": 260,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "naanbroed",
+    "butik": "lidl",
+    "pakningsmaengde": 260,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "graeskar",
+    "butik": "rema1000",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 2500,
+    "normalpris_oere": 2500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "graeskar",
+    "butik": "netto",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 2125,
+    "normalpris_oere": 2500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "graeskar",
+    "butik": "lidl",
+    "pakningsmaengde": 1000,
+    "enhed": "g",
+    "pris_oere": 2250,
+    "normalpris_oere": 2500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "rosenkaal",
+    "butik": "rema1000",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 2000,
+    "normalpris_oere": 2000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "rosenkaal",
+    "butik": "netto",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1700,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "rosenkaal",
+    "butik": "lidl",
+    "pakningsmaengde": 400,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pak_choi",
+    "butik": "rema1000",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pak_choi",
+    "butik": "netto",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "pak_choi",
+    "butik": "lidl",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "foraarsloeg",
+    "butik": "rema1000",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1200,
+    "normalpris_oere": 1200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "foraarsloeg",
+    "butik": "netto",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1020,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "foraarsloeg",
+    "butik": "lidl",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1080,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "radiser",
+    "butik": "rema1000",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1200,
+    "normalpris_oere": 1200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "radiser",
+    "butik": "netto",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1020,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "radiser",
+    "butik": "lidl",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1080,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "avocado",
+    "butik": "rema1000",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1500,
+    "normalpris_oere": 1500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "avocado",
+    "butik": "netto",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1275,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "avocado",
+    "butik": "lidl",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1350,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mango",
+    "butik": "rema1000",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 2000,
+    "normalpris_oere": 2000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mango",
+    "butik": "netto",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 1700,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mango",
+    "butik": "lidl",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "lime",
+    "butik": "rema1000",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 800,
+    "normalpris_oere": 800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "lime",
+    "butik": "netto",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 680,
+    "normalpris_oere": 800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "lime",
+    "butik": "lidl",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 720,
+    "normalpris_oere": 800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oliven",
+    "butik": "rema1000",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oliven",
+    "butik": "netto",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "oliven",
+    "butik": "lidl",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "soltoerrede_tomater",
+    "butik": "rema1000",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2400,
+    "normalpris_oere": 2400,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "soltoerrede_tomater",
+    "butik": "netto",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2040,
+    "normalpris_oere": 2400,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "soltoerrede_tomater",
+    "butik": "lidl",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2160,
+    "normalpris_oere": 2400,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kapers",
+    "butik": "rema1000",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1600,
+    "normalpris_oere": 1600,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kapers",
+    "butik": "netto",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1360,
+    "normalpris_oere": 1600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kapers",
+    "butik": "lidl",
+    "pakningsmaengde": 100,
+    "enhed": "g",
+    "pris_oere": 1440,
+    "normalpris_oere": 1600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "balsamico",
+    "butik": "rema1000",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 2000,
+    "normalpris_oere": 2000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "balsamico",
+    "butik": "netto",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1700,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "balsamico",
+    "butik": "lidl",
+    "pakningsmaengde": 250,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 2000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tahin",
+    "butik": "rema1000",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 3500,
+    "normalpris_oere": 3500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tahin",
+    "butik": "netto",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 2975,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "tahin",
+    "butik": "lidl",
+    "pakningsmaengde": 300,
+    "enhed": "g",
+    "pris_oere": 3150,
+    "normalpris_oere": 3500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mandler",
+    "butik": "rema1000",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 3000,
+    "normalpris_oere": 3000,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mandler",
+    "butik": "netto",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 2550,
+    "normalpris_oere": 3000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "mandler",
+    "butik": "lidl",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 2700,
+    "normalpris_oere": 3000,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "valnoedder",
+    "butik": "rema1000",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2800,
+    "normalpris_oere": 2800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "valnoedder",
+    "butik": "netto",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2380,
+    "normalpris_oere": 2800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "valnoedder",
+    "butik": "lidl",
+    "pakningsmaengde": 150,
+    "enhed": "g",
+    "pris_oere": 2520,
+    "normalpris_oere": 2800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gurkemeje",
+    "butik": "rema1000",
+    "pakningsmaengde": 40,
+    "enhed": "g",
+    "pris_oere": 1600,
+    "normalpris_oere": 1600,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gurkemeje",
+    "butik": "netto",
+    "pakningsmaengde": 40,
+    "enhed": "g",
+    "pris_oere": 1360,
+    "normalpris_oere": 1600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "gurkemeje",
+    "butik": "lidl",
+    "pakningsmaengde": 40,
+    "enhed": "g",
+    "pris_oere": 1440,
+    "normalpris_oere": 1600,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "koriander",
+    "butik": "rema1000",
+    "pakningsmaengde": 15,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "koriander",
+    "butik": "netto",
+    "pakningsmaengde": 15,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "koriander",
+    "butik": "lidl",
+    "pakningsmaengde": 15,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "persille",
+    "butik": "rema1000",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1500,
+    "normalpris_oere": 1500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "persille",
+    "butik": "netto",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1275,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "persille",
+    "butik": "lidl",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1350,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "dild",
+    "butik": "rema1000",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1500,
+    "normalpris_oere": 1500,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "dild",
+    "butik": "netto",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1275,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "dild",
+    "butik": "lidl",
+    "pakningsmaengde": 30,
+    "enhed": "g",
+    "pris_oere": 1350,
+    "normalpris_oere": 1500,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "chili",
+    "butik": "rema1000",
+    "pakningsmaengde": 50,
+    "enhed": "g",
+    "pris_oere": 1200,
+    "normalpris_oere": 1200,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "chili",
+    "butik": "netto",
+    "pakningsmaengde": 50,
+    "enhed": "g",
+    "pris_oere": 1020,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "chili",
+    "butik": "lidl",
+    "pakningsmaengde": 50,
+    "enhed": "g",
+    "pris_oere": 1080,
+    "normalpris_oere": 1200,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmel",
+    "butik": "rema1000",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1800,
+    "normalpris_oere": 1800,
+    "er_tilbud": false,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmel",
+    "butik": "netto",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1530,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
+  },
+  {
+    "produkt": "kokosmel",
+    "butik": "lidl",
+    "pakningsmaengde": 200,
+    "enhed": "g",
+    "pris_oere": 1620,
+    "normalpris_oere": 1800,
+    "er_tilbud": true,
+    "syntetisk": true
   }
 ]

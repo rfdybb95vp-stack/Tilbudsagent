@@ -68,7 +68,7 @@ def importer_opskrifter(nye, gem=False):
 
         if ret.get("hovedkategori") not in [
             "kylling", "oksekoed",
-            "grisekoed", "vegetar"
+            "grisekoed", "vegetar", "kalkun"
         ]:
             fejl.append("Ukendt hovedkategori")
 
