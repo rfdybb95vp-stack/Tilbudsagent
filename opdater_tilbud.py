@@ -167,6 +167,10 @@ def main():
     brugte = log.get(idag, 0)
     noegle = os.environ.get("PREJ_API_KEY")
 
+    if os.environ.get("GITHUB_ACTIONS") == "true" and not noegle:
+        raise RuntimeError("PREJ_API_KEY mangler i GitHub Secrets.")
+
+
     if not noegle:
         resultat = subprocess.run(
             [
