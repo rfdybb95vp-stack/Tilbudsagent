@@ -15,6 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    env:
+      TZ: Europe/Copenhagen
+
     steps:
       - name: Hent programkode
         uses: actions/checkout@v4
@@ -27,30 +30,41 @@ jobs:
       - name: Kontroller Python-kode
         run: |
           python -m py_compile opdater_tilbud.py
-          python -m py_compile opret_prisdatabase.py
+          python -m py_compile initialiser_database.py
           python -m py_compile soeg_tilbud.py
 
-      - name: Kontroller API-noegle
+      - name: Initialiser prisdatabase
+        run: python initialiser_database.py
+
+      - name: Test indsamlingsmotor med REMA 1000
         env:
           PREJ_API_KEY: ${{ secrets.PREJ_API_KEY }}
         run: |
-          python -c "import os; assert os.environ.get('PREJ_API_KEY'), 'API-noegle mangler'; print('API-noegle tilgaengelig')"
+          python - <<'PY'
+          import opdater_tilbud as agent
 
-      - name: Test forbindelse til Prej
-        run: |
-          curl --fail --silent --show-error --max-time 30 -I https://api.prej.app/openapi.json
+          agent.BUTIKKER = ["rema1000"]
+          agent.MAX_KALD = 5
+          agent.main()
+          PY
 
-      - name: Test autentificeret API-adgang
-        env:
-          PREJ_API_KEY: ${{ secrets.PREJ_API_KEY }}
+      - name: Kontroller indsamlede priser
         run: |
-          curl --fail --silent --show-error --max-time 30 \
-            -H "Authorization: Bearer $PREJ_API_KEY" \
-            "https://api.prej.app/v1/offers?chain=rema1000&limit=1" \
-            -o /tmp/prej_test.json
-          python -c "import json; d=json.load(open('/tmp/prej_test.json')); assert d.get('offers'), 'Ingen tilbud modtaget'; print('API-adgang OK'); print('Tilbud i alt:', d.get('total')); print('Datadato:', d.get('as_of'))"
+          python - <<'PY'
+          import sqlite3
 
-      - name: Initialiser og test prisdatabase
-        run: |
-          python initialiser_database.py
-          python -c "import sqlite3; db=sqlite3.connect('data/priser.db'); assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'; print('Databaseintegritet OK'); db.close()"
+          with sqlite3.connect("data/priser.db") as db:
+              antal = db.execute(
+                  "SELECT COUNT(*) FROM priser"
+              ).fetchone()[0]
+
+              assert antal > 0, "Ingen priser indsamlet"
+
+              assert db.execute(
+                  "PRAGMA integrity_check"
+              ).fetchone()[0] == "ok"
+
+              print("SUCCESS: Cloud-indsamling fungerer")
+              print("Antal prisregistreringer:", antal)
+              print("SUCCESS: Databaseintegritet OK")
+          PY
