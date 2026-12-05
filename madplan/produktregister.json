@@ -667,21 +667,21 @@
   "gule_aerter": {
     "soegning": "gule ærter",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "gule ærter"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "gulerod": {
     "soegning": "gulerødder",
