@@ -53,6 +53,12 @@ jobs:
             git push
           fi
 
+      - name: Installer madplansmotor
+        run: python -m pip install -r requirements.txt
+
+      - name: Generer madplan med faktiske priser
+        run: python -m madplan.faktisk_madplan
+
       - name: Gem analyseresultater
         if: success()
         uses: actions/upload-artifact@v4

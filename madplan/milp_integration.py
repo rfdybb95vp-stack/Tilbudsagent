@@ -37,6 +37,7 @@ def optimer_uge_milp(opskrifter, priser, dage,
         indkoebt[produkt] += antal * gram
 
         indkoebsliste[vare["butik"]].append({
+            **vare,
             "produkt": produkt,
             "antal": antal,
             "gram_pr_pakke": gram,
