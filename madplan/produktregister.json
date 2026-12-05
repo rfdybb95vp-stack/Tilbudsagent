@@ -591,78 +591,78 @@
   "graeskar": {
     "soegning": "græskar",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "græskar"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "grisekoed": {
     "soegning": "svinekød i tern",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "svinekød i tern"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "groenkaal": {
     "soegning": "grønkål",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "grønkål"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "groenne_linser": {
     "soegning": "grønne linser",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "grønne linser"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "gule_aerter": {
     "soegning": "gule ærter",
