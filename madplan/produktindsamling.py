@@ -16,6 +16,13 @@ def gem(sti, data):
     tmp.replace(sti)
 
 def main(api=None):
+    from collections import Counter
+    frekvens = Counter()
+    for ret in json.loads(Path("madplan/opskrifter.json").read_text()):
+        frekvens.update({
+            v["produkt"] for v in ret["ingredienser"]
+        })
+
     register = json.loads(REGISTER.read_text())
     katalog = json.loads(KATALOG.read_text()) if KATALOG.exists() else {}
 
@@ -38,9 +45,7 @@ def main(api=None):
         if not afventer:
             break
 
-        afventer.sort(key=lambda x: (
-            x[1]["soegeforsog"], x[0]
-        ))
+        afventer.sort(key=lambda x: (-frekvens.get(x[0], 0), x[1]["soegeforsog"], x[0]))
 
         produkt, info = afventer[0]
         indeks = info["soegeindeks"]
