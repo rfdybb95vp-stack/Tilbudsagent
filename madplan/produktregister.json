@@ -306,122 +306,122 @@
   "burgerboller": {
     "soegning": "burgerboller",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "burgerboller"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "butterdej": {
     "soegning": "butterdej",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "butterdej"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "cashewnoedder": {
     "soegning": "cashewnødder",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "cashewnødder"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "champignon": {
     "soegning": "champignon",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "champignon"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "champignon_brune": {
     "soegning": "brune champignon",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "brune champignon"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "chili": {
     "soegning": "stødt chili",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "stødt chili"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "citron": {
     "soegning": "citron",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
@@ -429,37 +429,37 @@
       "citron"
     ],
     "soegeindeks": 0,
-    "naeste_side": 1,
+    "naeste_side": 2,
     "soegning_faerdig": false,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "couscous": {
     "soegning": "couscous",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "couscous"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "dild": {
     "soegning": "dild",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "kandidater_indhentes",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
@@ -467,126 +467,126 @@
       "dild"
     ],
     "soegeindeks": 0,
-    "naeste_side": 1,
+    "naeste_side": 2,
     "soegning_faerdig": false,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "edamame": {
     "soegning": "edamamebønner",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "edamamebønner"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "filodej": {
     "soegning": "filodej",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "filodej"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "flaeskesteg": {
     "soegning": "flæskesteg",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "flæskesteg"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "floede": {
     "soegning": "piskefløde",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "piskefløde"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "foraarsloeg": {
     "soegning": "forårsløg",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "forårsløg"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "gaer": {
     "soegning": "gær",
     "produkt_ids": [],
-    "status": "afventer",
-    "seneste_soegning": null,
+    "status": "afventer_produktmatch",
+    "seneste_soegning": "2026-12-05",
     "seneste_prisopdatering": null,
     "godkendte_produkter": [],
     "afviste_produkter": [],
     "soegeord": [
       "gær"
     ],
-    "soegeindeks": 0,
+    "soegeindeks": 1,
     "naeste_side": 1,
-    "soegning_faerdig": false,
+    "soegning_faerdig": true,
     "kategori": null,
     "underkategori": null,
     "under_underkategori": null,
-    "soegeforsog": 0
+    "soegeforsog": 1
   },
   "graeskar": {
     "soegning": "græskar",
