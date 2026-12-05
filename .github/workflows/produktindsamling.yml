@@ -1,4 +1,4 @@
-name: Prej Produktindsamling Cloud
+name: Prej Cloudagent
 
 on:
   workflow_dispatch:
@@ -9,13 +9,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: prej-produktindsamling
+  group: prej-faelles
   cancel-in-progress: false
 
 jobs:
-  indsamling:
+  cloudagent:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
 
     env:
       TZ: Europe/Copenhagen
@@ -34,22 +34,29 @@ jobs:
         run: test -n "$PREJ_API_KEY"
 
       - name: Kontroller kode
-        run: |
-          python -m py_compile madplan/prej_api.py
-          python -m py_compile madplan/produktindsamling.py
+        run: python -m compileall -q madplan
 
-      - name: Indsaml produkter
-        run: python -m madplan.produktindsamling
+      - name: Koer samlet cloudagent
+        run: python -m madplan.cloudagent
 
       - name: Gem fremskridt permanent
         if: always()
         run: |
           git config user.name "Tilbudsagent Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add madplan/produktregister.json data/prej/produktkandidater.json
+          git add madplan/produktregister.json
+          git add data/prej/produktkandidater.json
           if git diff --cached --quiet; then
             echo "Ingen nye data"
           else
-            git commit -m "Automatisk opdatering af produktregister"
+            git commit -m "Automatisk opdatering af produktdata"
             git push
           fi
+
+      - name: Gem analyseresultater
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daglige-prisdata
+          path: data/madplan/
+          retention-days: 7

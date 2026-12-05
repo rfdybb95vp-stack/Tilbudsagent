@@ -15,11 +15,11 @@ def gem(sti, data):
     ))
     tmp.replace(sti)
 
-def main():
+def main(api=None):
     register = json.loads(REGISTER.read_text())
     katalog = json.loads(KATALOG.read_text()) if KATALOG.exists() else {}
 
-    api = PrejAPI(maks_kald=15)
+    api = api or PrejAPI(maks_kald=15)
     idag = datetime.now(
         ZoneInfo("Europe/Copenhagen")
     ).date().isoformat()

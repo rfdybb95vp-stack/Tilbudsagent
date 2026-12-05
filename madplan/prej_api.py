@@ -34,7 +34,7 @@ class PrejAPI:
         if self.kald >= self.maks_kald:
             raise RuntimeError("LOKAL_KALDSGRAENSE")
 
-        if self.resterende is not None and self.resterende <= 0:
+        if self.resterende is not None and self.resterende <= 3:
             raise RuntimeError("API_KVOTE_OPBRUGT")
 
         noegle = self._noegle()
