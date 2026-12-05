@@ -77,11 +77,12 @@ def opdater(test=True, api=None):
 
             nye[str(pid)] = vare
 
-        if len(nye) != len(batch):
-            raise RuntimeError(
-                "Ufuldstaendig batch - gamle data bevaret"
-            )
-
+        mangler = set(map(str, batch)) - set(nye)
+        for pid in mangler:
+            for varer in katalog.values():
+                if pid in varer:
+                    varer[pid]["prices"] = []
+            statistik["utilgaengelige_produkter"] += 1
         for varer in katalog.values():
             for pid in varer:
                 if pid in nye:
